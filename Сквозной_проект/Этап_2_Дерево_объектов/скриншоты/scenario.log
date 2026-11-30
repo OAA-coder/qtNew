@@ -1,0 +1,137 @@
+[CREATE] MainWindow (этап 2: дерево объектов)
+[TREE] FinanceManager -> MainWindow, карточки -> ExpensePanel
+=== СЦЕНАРИЙ ЭТАПА 2: создание карточек ===
+[CREATE] TransactionWidget id= 1 category= "Продукты" parent= "nullptr"
+[TREE] Карточка id= 1 -> текущие (родитель: "currentPanelContainer" )
+[CREATE] TransactionWidget id= 2 category= "Транспорт" parent= "nullptr"
+[TREE] Карточка id= 2 -> текущие (родитель: "currentPanelContainer" )
+[CREATE] TransactionWidget id= 3 category= "Жильё" parent= "nullptr"
+[TREE] Карточка id= 3 -> текущие (родитель: "currentPanelContainer" )
+[CREATE] TransactionWidget id= 4 category= "Развлечения" parent= "nullptr"
+[TREE] Карточка id= 4 -> текущие (родитель: "currentPanelContainer" )
+[SHOT] "docs/screenshots/stage2/01_main.png" QSize(1000, 780)
+=== СЦЕНАРИЙ ЭТАПА 2: перемещение карточки в архив (setParent) ===
+[MOVE] setParent: card id= 3 из "currentPanelContainer" в "archivePanelContainer"
+[SHOT] "docs/screenshots/stage2/02_archive.png" QSize(1000, 780)
+=== СЦЕНАРИЙ ЭТАПА 2: диалог дерева объектов ===
+
+===== ДЕРЕВО ОБЪЕКТОВ QOBJECT =====
+MainWindow::mainWindow <1000x780+0+0>
+    FinanceManager:: 
+    QVBoxLayout:: 
+        QHBoxLayout:: 
+            QVBoxLayout:: 
+        QHBoxLayout:: 
+    QLabel::appTitle <702x37+18+16>
+    QLabel::appSubtitle <702x17+18+55>
+    QDoubleSpinBox::budgetSpin <250x38+732+16>
+        QLineEdit::qt_spinbox_lineedit <226x22+10+8>
+            QWidgetLineControl:: 
+        QValidator::qt_spinboxvalidator 
+    QFrame::summaryCard <964x39+18+84>
+        QHBoxLayout:: 
+        QLabel::summaryLabel <352x17+15+11>
+            QWidgetTextControl:: 
+                QTextDocument:: 
+                    QTextDocumentLayout:: 
+                        QTextImageHandler:: 
+                    QTextFrame:: 
+        QProgressBar:: <566x10+383+14>
+    QFrame::inputCard <964x60+18+135>
+        QHBoxLayout:: 
+        QLineEdit::categoryEdit F<624x35+13+12>
+            QWidgetLineControl:: 
+            QAction::_q_qlineeditclearaction 
+            QLineEditIconButton:: <22x18+598+8>
+                QPropertyAnimation:: 
+        QDoubleSpinBox::amountSpin <200x38+647+11>
+            QLineEdit::qt_spinbox_lineedit <176x22+10+8>
+                QWidgetLineControl:: 
+            QValidator::qt_spinboxvalidator 
+        QPushButton::addButton <94x33+857+13>
+    QTabWidget::expenseTabs <964x485+18+207>
+        QStackedWidget::qt_tabwidget_stackedwidget <962x451+1+33>
+            QStackedLayout:: 
+            ExpensePanel::panelArchive I
+                QWidget::qt_scrollarea_viewport I
+                    QWidget::archivePanelContainer I
+                        QVBoxLayout:: 
+                        QLabel::emptyPanelLabel I
+                        TransactionWidget::transactionCard I
+                            QHBoxLayout:: 
+                                QVBoxLayout:: 
+                                QVBoxLayout:: 
+                            QLabel::cardCategory I
+                            QLabel::cardNote I
+                            QLabel::cardAmount I
+                            QLabel::cardDate I
+                            QToolButton::cardMoveButton I
+                            QToolButton::cardDeleteButton I
+                QWidget::qt_scrollarea_hcontainer I
+                    QScrollBar:: I
+                    QBoxLayout:: 
+                QWidget::qt_scrollarea_vcontainer I
+                    QScrollBar:: I
+                    QBoxLayout:: 
+            ExpensePanel::panelCurrent <962x451+0+0>
+                QWidget::qt_scrollarea_viewport <962x451+0+0>
+                    QWidget::currentPanelContainer <962x451+0+0>
+                        QVBoxLayout:: 
+                        QLabel::emptyPanelLabel I
+                        TransactionWidget::transactionCard <946x74+8+8>
+                            QHBoxLayout:: 
+                                QVBoxLayout:: 
+                                QVBoxLayout:: 
+                            QLabel::cardCategory <742x21+15+11>
+                            QLabel::cardNote I
+                            QLabel::cardAmount <88x25+767+11>
+                            QLabel::cardDate <88x24+767+39>
+                            QToolButton::cardMoveButton <30x30+865+22>
+                            QToolButton::cardDeleteButton <30x30+905+22>
+                        TransactionWidget::transactionCard <946x74+8+90>
+                            QHBoxLayout:: 
+                                QVBoxLayout:: 
+                                QVBoxLayout:: 
+                            QLabel::cardCategory <742x21+15+11>
+                            QLabel::cardNote I
+                            QLabel::cardAmount <88x25+767+11>
+                            QLabel::cardDate <88x24+767+39>
+                            QToolButton::cardMoveButton <30x30+865+22>
+                            QToolButton::cardDeleteButton <30x30+905+22>
+                        TransactionWidget::transactionCard <946x74+8+172>
+                            QHBoxLayout:: 
+                                QVBoxLayout:: 
+                                QVBoxLayout:: 
+                            QLabel::cardCategory <742x21+15+11>
+                            QLabel::cardNote I
+                            QLabel::cardAmount <88x25+767+11>
+                            QLabel::cardDate <88x24+767+39>
+                            QToolButton::cardMoveButton <30x30+865+22>
+                            QToolButton::cardDeleteButton <30x30+905+22>
+                QWidget::qt_scrollarea_hcontainer I
+                    QScrollBar:: I
+                    QBoxLayout:: 
+                QWidget::qt_scrollarea_vcontainer I
+                    QScrollBar:: I
+                    QBoxLayout:: 
+        QTabBar::qt_tabwidget_tabbar <964x33+0+0>
+            QToolButton::ScrollLeftButton I
+            QToolButton::ScrollRightButton I
+    QPushButton::dangerButton <118x33+18+704>
+    QPushButton::secondaryButton <141x33+146+704>
+    QLabel::hintLabel <395x33+587+704>
+    QLabel::statusLabel <964x17+18+749>
+===== КОНЕЦ ДЕРЕВА =====
+
+This plugin does not support propagateSizeHints()
+This plugin does not support raise()
+[SHOT] "docs/screenshots/stage2/03_object_tree.png" QSize(780, 700)
+[SHOT] "docs/screenshots/stage2/03b_object_tree_cards.png" QSize(780, 700)
+=== СЦЕНАРИЙ ЭТАПА 2: удаление всех карточек ===
+[DESTROY] TransactionWidget id= 1 category= "Продукты" parent= "QWidget:currentPanelContainer"
+[DESTROY] TransactionWidget id= 2 category= "Транспорт" parent= "QWidget:currentPanelContainer"
+[DESTROY] TransactionWidget id= 4 category= "Развлечения" parent= "QWidget:currentPanelContainer"
+[DESTROY] TransactionWidget id= 3 category= "Жильё" parent= "QWidget:archivePanelContainer"
+[SHOT] "docs/screenshots/stage2/04_cleared.png" QSize(1000, 780)
+=== СЦЕНАРИЙ ЭТАПА 2 ЗАВЕРШЁН ===
+[DESTROY] MainWindow: дети будут удалены автоматически

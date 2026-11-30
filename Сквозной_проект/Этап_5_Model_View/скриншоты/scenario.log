@@ -1,0 +1,37 @@
+[LOAD] файл не найден: "/home/master/учёба/screenshots/tools/build/finance_data.json" — стартуем с пустой моделью
+[CONN] expenseAdded -> обработчик A (статус)
+[CONN] динамических соединений категорий: 5
+[CONN] таймер -> автосохранение (5000 мс)
+[TIMER] таймер запущен, интервал 5000 мс
+[CREATE] MainWindow (этап 5: Model-View и делегат)
+[MODEL] TransactionModel + TransactionFilterProxy + TransactionDelegate
+[RESIZE] окно 1160 x 920 | панели: QList(47, 47)
+=== СЦЕНАРИЙ ЭТАПА 5: наполнение модели ===
+[MODEL] insertRows: 0 "Еда" 2450.5
+[HANDLER A] статус обновлён
+[MODEL] insertRows: 1 "Транспорт" 350
+[HANDLER A] статус обновлён
+[MODEL] insertRows: 2 "Жильё" 6000
+[HANDLER A] статус обновлён
+[MODEL] insertRows: 3 "Развлечения" 900
+[HANDLER A] статус обновлён
+[MODEL] insertRows: 4 "Здоровье" 1200
+[HANDLER A] статус обновлён
+[SHOT] "docs/screenshots/stage5/01_main.png" QSize(1160, 920)
+=== СЦЕНАРИЙ ЭТАПА 5: архив через модель ===
+[SHOT] "docs/screenshots/stage5/02_archive.png" QSize(1160, 920)
+=== СЦЕНАРИЙ ЭТАПА 5: поиск через прокси ===
+[SHOT] "docs/screenshots/stage5/03_search.png" QSize(1160, 920)
+=== СЦЕНАРИЙ ЭТАПА 5: редактирование делегатом ===
+[EDITOR] createEditor: карточка расхода
+[EDITOR] setEditorData: "Еда"
+[SHOT] "docs/screenshots/stage5/04_editor.png" QSize(1160, 920)
+[SHOT] "docs/screenshots/stage5/04b_editor_only.png" QSize(740, 78)
+[EDITOR] setEditorData: "Еда и напитки"
+[MODEL] setData category: "Еда и напитки"
+[EDITOR] setModelData: "Еда и напитки" 2450.5
+[SHOT] "docs/screenshots/stage5/05_after_edit.png" QSize(1160, 920)
+=== СЦЕНАРИЙ ЭТАПА 5: сортировка по сумме ===
+[SHOT] "docs/screenshots/stage5/06_sorted.png" QSize(1160, 920)
+=== СЦЕНАРИЙ ЭТАПА 5 ЗАВЕРШЁН ===
+[DESTROY] MainWindow: модель, view и делегат удалятся по дереву QObject

@@ -1,0 +1,90 @@
+[SCENARIO] platform= wayland  style= fusion  output= /home/master/учёба/labs/lab5_shopping_list/docs/screenshots
+[MODEL] modelReset: строк в модели 3
+[DELEGATE] создан PurchaseDelegate
+[INIT] окно создано; данные живут в модели, view их только показывает
+[PAINT] row= 0 текст= "Молоко"
+[PAINT] row= 1 текст= "Хлеб"
+[PAINT] row= 2 текст= "Яблоки"
+[PAINT] row= 0 текст= "Молоко"
+[PAINT] row= 1 текст= "Хлеб"
+[PAINT] row= 2 текст= "Яблоки"
+[SCENARIO] старт: модель 3 строк, combo 3 строк
+[MODEL] rowsInserted: parent= -1 first= 3 last= 3 rowCount= 4
+[MODEL] dataChanged: rows 3 .. 3 roles= QList(0, 2) text= "Сыр"
+[CRUD] addItem: в модель добавлено "Сыр" , всего строк: 4
+[PAINT] row= 0 текст= "Молоко"
+[PAINT] row= 1 текст= "Хлеб"
+[PAINT] row= 2 текст= "Яблоки"
+[PAINT] row= 3 текст= "Сыр"
+[PAINT] row= 0 текст= "Молоко"
+[PAINT] row= 1 текст= "Хлеб"
+[PAINT] row= 2 текст= "Яблоки"
+[PAINT] row= 3 текст= "Сыр"
+[MODEL] rowsInserted: parent= -1 first= 4 last= 4 rowCount= 5
+[MODEL] dataChanged: rows 4 .. 4 roles= QList(0, 2) text= "Колбаса"
+[CRUD] addItem: в модель добавлено "Колбаса" , всего строк: 5
+[PAINT] row= 0 текст= "Молоко"
+[PAINT] row= 1 текст= "Хлеб"
+[PAINT] row= 2 текст= "Яблоки"
+[PAINT] row= 3 текст= "Сыр"
+[PAINT] row= 4 текст= "Колбаса"
+[VIEW] selectionChanged
+[PAINT] row= 0 текст= "Молоко"
+[PAINT] row= 1 текст= "Хлеб"
+[PAINT] row= 2 текст= "Яблоки"
+[PAINT] row= 3 текст= "Сыр"
+[PAINT] row= 4 текст= "Колбаса"
+[PAINT] row= 0 текст= "Молоко"
+[PAINT] row= 1 текст= "Хлеб"
+[PAINT] row= 2 текст= "Яблоки"
+[PAINT] row= 3 текст= "Сыр"
+[PAINT] row= 4 текст= "Колбаса"
+[SHOT] docs/screenshots/01_main.png 1200 x 760
+[PAINT] row= 0 текст= "Молоко"
+[PAINT] row= 1 текст= "Хлеб"
+[PAINT] row= 2 текст= "Яблоки"
+[PAINT] row= 3 текст= "Сыр"
+[PAINT] row= 4 текст= "Колбаса"
+[PAINT] row= 0 текст= "Молоко"
+[PAINT] row= 1 текст= "Хлеб"
+[PAINT] row= 2 текст= "Яблоки"
+[PAINT] row= 3 текст= "Сыр"
+[PAINT] row= 4 текст= "Колбаса"
+[SHOT] docs/screenshots/02_add.png 1200 x 760
+[EDITOR] createEditor: открыт QLineEdit для строки 1
+[EDITOR] setEditorData: row= 1 text= "Хлеб"
+[PAINT] row= 0 текст= "Молоко"
+[PAINT] row= 1 текст= "Хлеб"
+[PAINT] row= 2 текст= "Яблоки"
+[PAINT] row= 3 текст= "Сыр"
+[PAINT] row= 4 текст= "Колбаса"
+[PAINT] row= 1 текст= "Хлеб"
+[SCENARIO] редактор поверх строки, geometry= QRect(3,47 1120x38)  viewport= QRect(0,0 1126x460)
+[PAINT] row= 1 текст= "Хлеб"
+[PAINT] row= 0 текст= "Молоко"
+[PAINT] row= 1 текст= "Хлеб"
+[PAINT] row= 2 текст= "Яблоки"
+[PAINT] row= 3 текст= "Сыр"
+[PAINT] row= 4 текст= "Колбаса"
+[SHOT] docs/screenshots/03_edit.png 1200 x 760
+[MODEL] dataChanged: rows 1 .. 1 roles= QList(0, 2) text= "Хлеб бородинский"
+[EDITOR] setEditorData: row= 1 text= "Хлеб бородинский"
+[EDITOR] setModelData: сохранено в модель: "Хлеб бородинский" row= 1
+[PAINT] row= 0 текст= "Молоко"
+[PAINT] row= 1 текст= "Хлеб бородинский"
+[PAINT] row= 2 текст= "Яблоки"
+[PAINT] row= 3 текст= "Сыр"
+[PAINT] row= 4 текст= "Колбаса"
+[PAINT] row= 1 текст= "Хлеб бородинский"
+[SCENARIO] после редактирования: модель=« Хлеб бородинский », combo=« Хлеб бородинский »
+[PAINT] row= 0 текст= "Молоко"
+[PAINT] row= 1 текст= "Хлеб бородинский"
+[PAINT] row= 2 текст= "Яблоки"
+[PAINT] row= 3 текст= "Сыр"
+[PAINT] row= 4 текст= "Колбаса"
+[SHOT] docs/screenshots/04_after_edit.png 1200 x 760
+[MODEL] modelReset: строк в модели 0
+[CRUD] clearAll: модель сброшена
+[SHOT] docs/screenshots/05_cleared.png 1200 x 760
+[SCENARIO] готово; финальный статус: « Элементов в модели: 0 | выделение: нет »
+[DESTROY] MainWindow (модель и view удалятся автоматически)

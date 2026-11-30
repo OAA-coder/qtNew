@@ -1,0 +1,59 @@
+=====================================================
+ FinanceTracker — этап 1 (ЛР1: QObject, сигналы и слоты)
+ Класс FinanceManager: FinanceManager
+ Стартовый бюджет: 10 000,00 ₽
+ Введите help для списка команд.
+=====================================================
+> budget 12000
+[СИГНАЛ] budgetChanged → 12 000,00 ₽
+> add Еда 1250 обед в столовой
+[СИГНАЛ] expenseAdded: Еда на 1 250,00 ₽, остаток 10 750,00 ₽
+> add Транспорт 350 проездной
+[СИГНАЛ] expenseAdded: Транспорт на 350,00 ₽, остаток 10 400,00 ₽
+> add Жильё 6000 аренда
+[СИГНАЛ] expenseAdded: Жильё на 6 000,00 ₽, остаток 4 400,00 ₽
+> list
+  #1  30.11.2026 18:37  Еда  1 250,00 ₽
+  #2  30.11.2026 18:37  Транспорт  350,00 ₽
+  #3  30.11.2026 18:37  Жильё  6 000,00 ₽
+> report
+=== ФИНАНСОВЫЙ ОТЧЁТ ===
+Бюджет:    12 000,00 ₽
+Потрачено: 7 600,00 ₽
+Остаток:   4 400,00 ₽
+Операций:  3
+---------------------------------------------------------------
+  ID  Дата              Категория       Сумма         Примечание
+  1  30.11.2026 18:37  Еда               1 250,00 ₽  обед в столовой
+  2  30.11.2026 18:37  Транспорт           350,00 ₽  проездной
+  3  30.11.2026 18:37  Жильё             6 000,00 ₽  аренда
+> meta
+
+=== МЕТАИНФОРМАЦИЯ Qt ===
+Класс: FinanceManager
+Свойства (Q_PROPERTY):
+  objectName : QString  (NOTIFY objectNameChanged(QString))
+  budget : double  (NOTIFY budgetChanged(double))
+  spent : double  (NOTIFY spentChanged(double))
+  expenseCount : int  (NOTIFY expensesChanged(int))
+Сигналы и слоты класса:
+  signal budgetChanged(double)
+  signal spentChanged(double)
+  signal expensesChanged(int)
+  signal expenseAdded(QString,double,double)
+  signal expenseRemoved(int)
+  signal expenseArchived(int,bool)
+  signal expensesCleared()
+  signal errorOccurred(QString)
+  signal reportReady(QString)
+  slot   setBudget(double)
+  slot   addExpense(QString,double)
+  slot   addExpense(QString,double,QString)
+  slot   removeExpense(int)
+  slot   setArchived(int,bool)
+  slot   clearExpenses()
+  slot   reset()
+  slot   requestReport()
+MOC зарегистрировал класс — сигналы и слоты работают.
+> quit
+До свидания! Итоговый остаток: 4 400,00 ₽

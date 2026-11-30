@@ -1,0 +1,14 @@
+build/
+build-*/
+debug/
+release/
+*.user
+*.o
+moc_*
+ui_*
+qrc_*
+*.exe
+*.dll
+*.so
+*.dylib
+finance_data.json

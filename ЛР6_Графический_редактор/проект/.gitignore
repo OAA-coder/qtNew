@@ -1,0 +1,35 @@
+# Артефакты сборки
+build/
+build-*/
+debug/
+release/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+qmake.stash
+
+# Объектные файлы и сгенерированные MOC/UIC/RCC
+*.o
+*.obj
+moc_*
+ui_*
+qrc_*
+
+# Пользовательские файлы IDE
+*.user
+*.user.*
+.vscode/
+.idea/
+
+# Исполняемые файлы и библиотеки
+ShapeEditor
+*.exe
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# Прочее
+.DS_Store
+Thumbs.db

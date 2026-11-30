@@ -1,0 +1,52 @@
+[LOAD] файл не найден: "/home/master/учёба/screenshots/tools/build/finance_data.json" — стартуем с пустым списком
+[CONN] expenseAdded -> обработчик A (статус)
+[CONN] динамических соединений категорий: 5
+[CONN] таймер -> автосохранение (5000 мс)
+[TIMER] таймер запущен, интервал 5000 мс
+[CREATE] MainWindow (этап 3: QTimer и динамические соединения)
+[TREE] FinanceManager -> MainWindow, карточки -> ExpensePanel
+=== СЦЕНАРИЙ ЭТАПА 3: расходы и быстрые категории ===
+[CREATE] TransactionWidget id= 1 category= "Продукты" parent= "nullptr"
+[TREE] Карточка id= 1 -> текущие (родитель: "currentPanelContainer" )
+[HANDLER A] статус обновлён
+[CREATE] TransactionWidget id= 2 category= "Транспорт" parent= "nullptr"
+[TREE] Карточка id= 2 -> текущие (родитель: "currentPanelContainer" )
+[HANDLER A] статус обновлён
+[CREATE] TransactionWidget id= 3 category= "Жильё" parent= "nullptr"
+[TREE] Карточка id= 3 -> текущие (родитель: "currentPanelContainer" )
+[HANDLER A] статус обновлён
+[CREATE] TransactionWidget id= 4 category= "Развлечения" parent= "nullptr"
+[TREE] Карточка id= 4 -> текущие (родитель: "currentPanelContainer" )
+[HANDLER A] статус обновлён
+[SHOT] "docs/screenshots/stage3/01_main.png" QSize(1040, 860)
+=== СЦЕНАРИЙ ЭТАПА 3: динамическое добавление категории ===
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+[CONN] динамических соединений категорий: 6
+[CATEGORY] добавлена "Образование"
+[SHOT] "docs/screenshots/stage3/02_category.png" QSize(1040, 860)
+=== СЦЕНАРИЙ ЭТАПА 3: ожидание автосохранения (5 с) ===
+[TIMER] тик автосохранения
+[SAVE] операций: 4 -> "/home/master/учёба/screenshots/tools/build/finance_data.json"
+Файл данных существует: true
+[SHOT] "docs/screenshots/stage3/03_autosave.png" QSize(1040, 860)
+=== СЦЕНАРИЙ ЭТАПА 3: переключение режима таймера ===
+[CONN] старое соединение таймера разорвано
+[CONN] таймер -> проверка бюджета (1000 мс)
+[TIMER] режим переключён: проверка бюджета
+[TIMER] проверка бюджета: остаток "5 299,50 ₽"
+[SHOT] "docs/screenshots/stage3/04_budget_check.png" QSize(1040, 860)
+=== СЦЕНАРИЙ ЭТАПА 3: переподключение обработчика расхода ===
+[CONN] обработчик expenseAdded разорван
+[CONN] expenseAdded -> обработчик B (заголовок окна)
+[SHOT] "docs/screenshots/stage3/06_handler_b.png" QSize(1040, 860)
+=== СЦЕНАРИЙ ЭТАПА 3: предупреждение о низком остатке ===
+[CONN] создано динамическое соединение мигания предупреждения
+[TIMER] проверка бюджета: остаток "299,50 ₽"
+[SHOT] "docs/screenshots/stage3/05_warning.png" QSize(1040, 860)
+=== СЦЕНАРИЙ ЭТАПА 3 ЗАВЕРШЁН ===
+[DESTROY] MainWindow: дети будут удалены автоматически
+[DESTROY] TransactionWidget id= 1 category= "Продукты" parent= "QWidget:currentPanelContainer"
+[DESTROY] TransactionWidget id= 2 category= "Транспорт" parent= "QWidget:currentPanelContainer"
+[DESTROY] TransactionWidget id= 3 category= "Жильё" parent= "QWidget:currentPanelContainer"
+[DESTROY] TransactionWidget id= 4 category= "Развлечения" parent= "QWidget:currentPanelContainer"

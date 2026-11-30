@@ -1,0 +1,162 @@
+18:17:47.278 INFO === Сценарий скриншотов ЛР6: ShapeEditor ===
+18:17:47.278 INFO [ENV] Qt 6.12.1, platform: offscreen, output: /home/master/учёба/labs/lab6_shape_editor/docs/screenshots
+18:17:47.279 DEBUG [CREATE] DrawingCanvas
+18:17:47.279 DEBUG [COLOR] цвет: #000000
+18:17:47.287 DEBUG [INIT] ShapeEditor готов: ЛКМ — рисовать, Ctrl+Z — отменить, Ctrl+S — сохранить PNG
+18:17:47.292 DEBUG [PAINT] фигур: 0 | AA: вкл
+18:17:47.292 INFO [CHECK OK] все элементы интерфейса найдены
+18:17:47.292 INFO [UI] окно 900×680, холст 876×514
+18:17:47.292 INFO === 01_main: пустой холст, панель, статус ===
+18:17:47.292 INFO [CHECK OK] 01: статус «Фигур: 0»
+18:17:47.294 DEBUG [PAINT] фигур: 0 | AA: вкл
+18:17:47.309 INFO [SHOT] /home/master/учёба/labs/lab6_shape_editor/docs/screenshots/01_main.png (900×680)
+18:17:47.310 INFO [CHECK OK] 01_main.png сохранён
+18:17:47.310 INFO [STATUS] Инструмент: линия | Цвет: #000000 | Фигур: 0 | AA: вкл
+18:17:47.310 INFO === 02_shapes_aa_on: 6 фигур, AA включён ===
+18:17:47.310 DEBUG [WIDTH] толщина пера: 4 px
+18:17:47.310 DEBUG [TOOL] инструмент: линия
+18:17:47.310 DEBUG [COLOR] цвет: #000000
+18:17:47.310 DEBUG [MOUSE] press (61, 67), инструмент: линия, цвет: #000000
+18:17:47.310 DEBUG [PAINT] фигур: 0 + резина | AA: вкл
+18:17:47.311 DEBUG [PAINT] фигур: 0 + резина | AA: вкл
+18:17:47.311 DEBUG [PAINT] фигур: 0 + резина | AA: вкл
+18:17:47.311 DEBUG [PAINT] фигур: 0 + резина | AA: вкл
+18:17:47.311 DEBUG [PAINT] фигур: 0 + резина | AA: вкл
+18:17:47.311 DEBUG [PAINT] фигур: 0 + резина | AA: вкл
+18:17:47.311 DEBUG [PAINT] фигур: 0 + резина | AA: вкл
+18:17:47.311 DEBUG [PAINT] фигур: 0 + резина | AA: вкл
+18:17:47.311 DEBUG [PAINT] фигур: 0 + резина | AA: вкл
+18:17:47.311 DEBUG [PAINT] фигур: 0 + резина | AA: вкл
+18:17:47.311 DEBUG [PAINT] фигур: 0 + резина | AA: вкл
+18:17:47.311 DEBUG [MOUSE] release (298, 247) | фигур в списке: 1
+18:17:47.312 DEBUG [PAINT] фигур: 1 | AA: вкл
+18:17:47.312 DEBUG [TOOL] инструмент: прямоугольник
+18:17:47.312 DEBUG [COLOR] цвет: #e74c3c
+18:17:47.312 DEBUG [MOUSE] press (114, 319), инструмент: прямоугольник, цвет: #e74c3c
+18:17:47.312 DEBUG [PAINT] фигур: 1 + резина | AA: вкл
+18:17:47.313 DEBUG [PAINT] фигур: 1 + резина | AA: вкл
+18:17:47.313 DEBUG [PAINT] фигур: 1 + резина | AA: вкл
+18:17:47.313 DEBUG [PAINT] фигур: 1 + резина | AA: вкл
+18:17:47.313 DEBUG [PAINT] фигур: 1 + резина | AA: вкл
+18:17:47.313 DEBUG [PAINT] фигур: 1 + резина | AA: вкл
+18:17:47.313 DEBUG [PAINT] фигур: 1 + резина | AA: вкл
+18:17:47.313 DEBUG [PAINT] фигур: 1 + резина | AA: вкл
+18:17:47.314 DEBUG [PAINT] фигур: 1 + резина | AA: вкл
+18:17:47.314 DEBUG [PAINT] фигур: 1 + резина | AA: вкл
+18:17:47.314 DEBUG [PAINT] фигур: 1 + резина | AA: вкл
+18:17:47.314 DEBUG [MOUSE] release (333, 463) | фигур в списке: 2
+18:17:47.314 DEBUG [PAINT] фигур: 2 | AA: вкл
+18:17:47.314 DEBUG [TOOL] инструмент: эллипс
+18:17:47.314 DEBUG [COLOR] цвет: #2ecc71
+18:17:47.315 DEBUG [MOUSE] press (403, 62), инструмент: эллипс, цвет: #2ecc71
+18:17:47.315 DEBUG [PAINT] фигур: 2 + резина | AA: вкл
+18:17:47.315 DEBUG [PAINT] фигур: 2 + резина | AA: вкл
+18:17:47.316 DEBUG [PAINT] фигур: 2 + резина | AA: вкл
+18:17:47.316 DEBUG [PAINT] фигур: 2 + резина | AA: вкл
+18:17:47.316 DEBUG [PAINT] фигур: 2 + резина | AA: вкл
+18:17:47.316 DEBUG [PAINT] фигур: 2 + резина | AA: вкл
+18:17:47.316 DEBUG [PAINT] фигур: 2 + резина | AA: вкл
+18:17:47.316 DEBUG [PAINT] фигур: 2 + резина | AA: вкл
+18:17:47.317 DEBUG [PAINT] фигур: 2 + резина | AA: вкл
+18:17:47.317 DEBUG [PAINT] фигур: 2 + резина | AA: вкл
+18:17:47.317 DEBUG [PAINT] фигур: 2 + резина | AA: вкл
+18:17:47.317 DEBUG [MOUSE] release (675, 236) | фигур в списке: 3
+18:17:47.318 DEBUG [PAINT] фигур: 3 | AA: вкл
+18:17:47.318 DEBUG [TOOL] инструмент: линия
+18:17:47.318 DEBUG [COLOR] цвет: #3498db
+18:17:47.319 DEBUG [MOUSE] press (815, 247), инструмент: линия, цвет: #3498db
+18:17:47.319 DEBUG [PAINT] фигур: 3 + резина | AA: вкл
+18:17:47.320 DEBUG [PAINT] фигур: 3 + резина | AA: вкл
+18:17:47.320 DEBUG [PAINT] фигур: 3 + резина | AA: вкл
+18:17:47.320 DEBUG [PAINT] фигур: 3 + резина | AA: вкл
+18:17:47.320 DEBUG [PAINT] фигур: 3 + резина | AA: вкл
+18:17:47.321 DEBUG [PAINT] фигур: 3 + резина | AA: вкл
+18:17:47.321 DEBUG [PAINT] фигур: 3 + резина | AA: вкл
+18:17:47.321 DEBUG [PAINT] фигур: 3 + резина | AA: вкл
+18:17:47.322 DEBUG [PAINT] фигур: 3 + резина | AA: вкл
+18:17:47.322 DEBUG [PAINT] фигур: 3 + резина | AA: вкл
+18:17:47.322 DEBUG [PAINT] фигур: 3 + резина | AA: вкл
+18:17:47.322 DEBUG [MOUSE] release (613, 93) | фигур в списке: 4
+18:17:47.323 DEBUG [PAINT] фигур: 4 | AA: вкл
+18:17:47.323 DEBUG [TOOL] инструмент: прямоугольник
+18:17:47.323 DEBUG [MOUSE] press (543, 463), инструмент: прямоугольник, цвет: #3498db
+18:17:47.324 DEBUG [PAINT] фигур: 4 + резина | AA: вкл
+18:17:47.324 DEBUG [PAINT] фигур: 4 + резина | AA: вкл
+18:17:47.325 DEBUG [PAINT] фигур: 4 + резина | AA: вкл
+18:17:47.325 DEBUG [PAINT] фигур: 4 + резина | AA: вкл
+18:17:47.325 DEBUG [PAINT] фигур: 4 + резина | AA: вкл
+18:17:47.325 DEBUG [PAINT] фигур: 4 + резина | AA: вкл
+18:17:47.326 DEBUG [PAINT] фигур: 4 + резина | AA: вкл
+18:17:47.326 DEBUG [PAINT] фигур: 4 + резина | AA: вкл
+18:17:47.326 DEBUG [PAINT] фигур: 4 + резина | AA: вкл
+18:17:47.326 DEBUG [PAINT] фигур: 4 + резина | AA: вкл
+18:17:47.327 DEBUG [PAINT] фигур: 4 + резина | AA: вкл
+18:17:47.327 DEBUG [MOUSE] release (359, 324) | фигур в списке: 5
+18:17:47.328 DEBUG [PAINT] фигур: 5 | AA: вкл
+18:17:47.328 DEBUG [TOOL] инструмент: эллипс
+18:17:47.328 DEBUG [COLOR] цвет: #e74c3c
+18:17:47.328 DEBUG [MOUSE] press (806, 463), инструмент: эллипс, цвет: #e74c3c
+18:17:47.329 DEBUG [PAINT] фигур: 5 + резина | AA: вкл
+18:17:47.329 DEBUG [PAINT] фигур: 5 + резина | AA: вкл
+18:17:47.330 DEBUG [PAINT] фигур: 5 + резина | AA: вкл
+18:17:47.330 DEBUG [PAINT] фигур: 5 + резина | AA: вкл
+18:17:47.330 DEBUG [PAINT] фигур: 5 + резина | AA: вкл
+18:17:47.331 DEBUG [PAINT] фигур: 5 + резина | AA: вкл
+18:17:47.331 DEBUG [PAINT] фигур: 5 + резина | AA: вкл
+18:17:47.332 DEBUG [PAINT] фигур: 5 + резина | AA: вкл
+18:17:47.332 DEBUG [PAINT] фигур: 5 + резина | AA: вкл
+18:17:47.332 DEBUG [PAINT] фигур: 5 + резина | AA: вкл
+18:17:47.333 DEBUG [PAINT] фигур: 5 + резина | AA: вкл
+18:17:47.333 DEBUG [MOUSE] release (639, 293) | фигур в списке: 6
+18:17:47.334 DEBUG [PAINT] фигур: 6 | AA: вкл
+18:17:47.334 INFO [CHECK OK] 02: на холсте 6 фигур
+18:17:47.334 INFO [CHECK OK] 02: в статусе AA включён
+18:17:47.336 DEBUG [PAINT] фигур: 6 | AA: вкл
+18:17:47.353 INFO [SHOT] /home/master/учёба/labs/lab6_shape_editor/docs/screenshots/02_shapes_aa_on.png (900×680)
+18:17:47.353 INFO [CHECK OK] 02_shapes_aa_on.png сохранён
+18:17:47.353 INFO [STATUS] Инструмент: эллипс | Цвет: #e74c3c | Фигур: 6 | AA: вкл
+18:17:47.353 INFO === 03_rubber_band: press+move, release ещё не было ===
+18:17:47.353 DEBUG [MOUSE] press (315, 257), инструмент: эллипс, цвет: #e74c3c
+18:17:47.353 DEBUG [PAINT] фигур: 6 + резина | AA: вкл
+18:17:47.354 DEBUG [PAINT] фигур: 6 + резина | AA: вкл
+18:17:47.354 DEBUG [PAINT] фигур: 6 + резина | AA: вкл
+18:17:47.355 DEBUG [PAINT] фигур: 6 + резина | AA: вкл
+18:17:47.355 INFO [CHECK OK] 03: до release в списке по-прежнему 6 фигур (резина — временная)
+18:17:47.356 DEBUG [PAINT] фигур: 6 + резина | AA: вкл
+18:17:47.373 INFO [SHOT] /home/master/учёба/labs/lab6_shape_editor/docs/screenshots/03_rubber_band.png (900×680)
+18:17:47.373 INFO [CHECK OK] 03_rubber_band.png сохранён
+18:17:47.373 INFO [STATUS] Инструмент: эллипс | Цвет: #e74c3c | Фигур: 6 | AA: вкл
+18:17:47.373 DEBUG [MOUSE] release (526, 432) | фигур в списке: 7
+18:17:47.374 DEBUG [PAINT] фигур: 7 | AA: вкл
+18:17:47.375 INFO [CHECK OK] 03: release зафиксировал 7-ю фигуру
+18:17:47.375 DEBUG [UNDO] отменена последняя фигура, осталось: 6
+18:17:47.375 DEBUG [PAINT] фигур: 6 | AA: вкл
+18:17:47.375 INFO [CHECK OK] 03: undo вернул 6 фигур
+18:17:47.375 INFO === 04_aa_off: те же 6 фигур, AA выключен ===
+18:17:47.375 DEBUG [AA] сглаживание: выкл
+18:17:47.376 DEBUG [PAINT] фигур: 6 | AA: выкл
+18:17:47.376 INFO [CHECK OK] 04: в статусе AA выключен
+18:17:47.376 INFO [CHECK OK] 04: фигур по-прежнему 6
+18:17:47.377 DEBUG [PAINT] фигур: 6 | AA: выкл
+18:17:47.392 INFO [SHOT] /home/master/учёба/labs/lab6_shape_editor/docs/screenshots/04_aa_off.png (900×680)
+18:17:47.392 INFO [CHECK OK] 04_aa_off.png сохранён
+18:17:47.392 INFO [STATUS] Инструмент: эллипс | Цвет: #e74c3c | Фигур: 6 | AA: выкл
+18:17:47.392 INFO === 05_undo_clear: undo, затем очистка ===
+18:17:47.392 DEBUG [UNDO] отменена последняя фигура, осталось: 5
+18:17:47.393 DEBUG [PAINT] фигур: 5 | AA: выкл
+18:17:47.393 INFO [CHECK OK] 05: после undo 5 фигур
+18:17:47.393 DEBUG [CLEAR] холст очищен, фигур: 0
+18:17:47.393 DEBUG [PAINT] фигур: 0 | AA: выкл
+18:17:47.393 INFO [CHECK OK] 05: после очистки 0 фигур
+18:17:47.393 INFO [CHECK OK] 05: статус «Фигур: 0»
+18:17:47.393 INFO [CHECK OK] 05: кнопка «Отменить» заблокирована
+18:17:47.394 DEBUG [PAINT] фигур: 0 | AA: выкл
+18:17:47.409 INFO [SHOT] /home/master/учёба/labs/lab6_shape_editor/docs/screenshots/05_undo_clear.png (900×680)
+18:17:47.409 INFO [CHECK OK] 05_undo_clear.png сохранён
+18:17:47.409 INFO [STATUS] Инструмент: эллипс | Цвет: #e74c3c | Фигур: 0 | AA: выкл
+18:17:47.409 INFO === 06_aa_compare: увеличение ×3 реальных пикселей ===
+18:17:47.450 INFO [CHECK OK] 06_aa_compare.png сохранён
+18:17:47.450 INFO [SHOT] /home/master/учёба/labs/lab6_shape_editor/docs/screenshots/06_aa_compare.png (1560×704)
+18:17:47.451 DEBUG [DESTROY] MainWindow
+18:17:47.451 DEBUG [DESTROY] DrawingCanvas
+18:17:47.451 INFO === Сценарий завершён: проверок 19, ошибок 0 ===

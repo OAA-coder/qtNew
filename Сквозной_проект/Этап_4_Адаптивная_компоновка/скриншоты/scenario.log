@@ -1,0 +1,54 @@
+[LOAD] файл не найден: "/home/master/учёба/screenshots/tools/build/finance_data.json" — стартуем с пустым списком
+[CONN] expenseAdded -> обработчик A (статус)
+[CONN] динамических соединений категорий: 5
+[CONN] таймер -> автосохранение (5000 мс)
+[TIMER] таймер запущен, интервал 5000 мс
+[CREATE] MainWindow (этап 3: QTimer и динамические соединения)
+[TREE] FinanceManager -> MainWindow, карточки -> ExpensePanel
+[RESIZE] окно 1120 x 920 | панели: QList(47, 47)
+=== СЦЕНАРИЙ ЭТАПА 4: форма с датой и примечанием ===
+[CREATE] TransactionWidget id= 1 category= "Еда" parent= "nullptr"
+[TREE] Карточка id= 1 -> текущие (родитель: "currentPanelContainer" )
+[HANDLER A] статус обновлён
+[CREATE] TransactionWidget id= 2 category= "Транспорт" parent= "nullptr"
+[TREE] Карточка id= 2 -> текущие (родитель: "currentPanelContainer" )
+[HANDLER A] статус обновлён
+[CREATE] TransactionWidget id= 3 category= "Жильё" parent= "nullptr"
+[TREE] Карточка id= 3 -> текущие (родитель: "currentPanelContainer" )
+[HANDLER A] статус обновлён
+[CREATE] TransactionWidget id= 4 category= "Развлечения" parent= "nullptr"
+[TREE] Карточка id= 4 -> текущие (родитель: "currentPanelContainer" )
+[HANDLER A] статус обновлён
+[SHOT] "docs/screenshots/stage4/01_normal.png" QSize(1120, 920)
+=== СЦЕНАРИЙ ЭТАПА 4: дамп политик и размеров ===
+
+=== ДАМП QSIZEPOLICY И РАЗМЕРОВ ===
+Окно: 1120 x 920 | QSplitter: QList(360, 718) | handle: 6
+mainSplitter (QSplitter) | policy: Expanding / Preferred | size: 1084 x 665 | hint: 606 x 408 | minHint: 756 x 105
+categoryCombo (QComboBox) | policy: Expanding / Fixed | size: 225 x 34 | hint: 113 x 34 | minHint: 80 x 34
+amountSpin (QDoubleSpinBox) | policy: Expanding / Fixed | size: 225 x 38 | hint: 135 x 38 | minHint: 125 x 38
+dateEdit (QDateEdit) | policy: Expanding / Fixed | size: 225 x 37 | hint: 104 x 37 | minHint: 104 x 37
+noteEdit (QLineEdit) | policy: Expanding / Preferred | size: 225 x 35 | hint: 152 x 35 | minHint: 84 x 35
+addButton (QPushButton) | policy: Expanding / Fixed | size: 314 x 33 | hint: 140 x 33 | minHint: 140 x 33
+panelCurrent (ExpensePanel) | policy: Expanding / Expanding | size: 716 x 631 | hint: 303 x 98 | minHint: 68 x 68
+panelArchive (ExpensePanel) | policy: Expanding / Expanding | size: 100 x 30 | hint: 260 x 115 | minHint: 68 x 68
+expenseTabs (QTabWidget) | policy: Expanding / Expanding | size: 718 x 665 | hint: 307 x 152 | minHint: 127 x 105
+statusLabel (QLabel) | policy: Preferred / Preferred | size: 1084 x 17 | hint: 275 x 34 | minHint: 77 x 17
+=== КОНЕЦ ДАМПА ===
+
+=== СЦЕНАРИЙ ЭТАПА 4: компактный режим, 960x720 ===
+[LAYOUT] компактный режим: вкл | margins QMargins(8, 8, 8, 8) | spacing 6
+[RESIZE] окно 960 x 720 | панели: QList(360, 582)
+[SHOT] "docs/screenshots/stage4/02_compact.png" QSize(960, 720)
+=== СЦЕНАРИЙ ЭТАПА 4: минимальное окно 900x700 ===
+[RESIZE] окно 900 x 700 | панели: QList(360, 522)
+[SHOT] "docs/screenshots/stage4/03_narrow.png" QSize(900, 700)
+=== СЦЕНАРИЙ ЭТАПА 4: широкое окно 1280x900 ===
+[RESIZE] окно 1280 x 900 | панели: QList(360, 902)
+[SHOT] "docs/screenshots/stage4/04_wide.png" QSize(1280, 900)
+=== СЦЕНАРИЙ ЭТАПА 4 ЗАВЕРШЁН ===
+[DESTROY] MainWindow: дети будут удалены автоматически
+[DESTROY] TransactionWidget id= 1 category= "Еда" parent= "QWidget:currentPanelContainer"
+[DESTROY] TransactionWidget id= 2 category= "Транспорт" parent= "QWidget:currentPanelContainer"
+[DESTROY] TransactionWidget id= 3 category= "Жильё" parent= "QWidget:currentPanelContainer"
+[DESTROY] TransactionWidget id= 4 category= "Развлечения" parent= "QWidget:currentPanelContainer"

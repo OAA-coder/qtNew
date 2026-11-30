@@ -1,0 +1,36 @@
+# Каталоги сборки и артефакты CMake/Ninja
+build/
+build-*/
+debug/
+release/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+install_manifest.txt
+.ninja_deps
+.ninja_log
+
+# Файлы IDE / пользовательские настройки
+*.user
+*.user.*
+.vscode/
+.idea/
+
+# Объектные файлы и автогенерированные файлы Qt
+*.o
+*.obj
+moc_*
+ui_*
+qrc_*
+
+# Бинарники и разделяемые библиотеки
+*.exe
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# Прочее
+*.autosave
+*~
+.DS_Store
