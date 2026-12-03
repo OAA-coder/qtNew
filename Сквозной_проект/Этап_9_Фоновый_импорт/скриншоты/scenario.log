@@ -1,0 +1,116 @@
+18:31:45.736 INFO === Скриншоты сквозного проекта, этап 9 ===
+18:31:45.736 INFO [ENV] Qt 6.12.1, platform: offscreen
+18:31:45.746 DEBUG [CREATE] SpinnerWidget (angle зарегистрирован MOC)
+18:31:45.751 DEBUG [CREATE] NotificationWidget
+18:31:45.751 DEBUG [CREATE] AmountFilter (сумма: цифры + один разделитель)
+18:31:45.751 DEBUG [FILTER] AmountFilter установлен на amountEdit
+18:31:45.751 DEBUG [CREATE] HotkeyFilter (Ctrl+F на уровне приложения)
+18:31:45.751 DEBUG [HOTKEY] Ctrl+S — сохранить, Ctrl+N — новый расход, Ctrl+F — поиск
+18:31:45.751 DEBUG [WORKER] CsvImportWorker создан в потоке 0x7e84d4e29840
+18:31:45.751 DEBUG [IMPORT] рабочий поток запущен
+18:31:45.751 DEBUG [LOAD] файл не найден: "/home/master/учёба/screenshots/tools/skvoznoy/build/finance_data.json" — стартуем с пустой моделью
+18:31:45.751 DEBUG [CONN] expenseAdded -> обработчик A (статус)
+18:31:45.752 DEBUG [CONN] динамических соединений категорий: 5
+18:31:45.752 DEBUG [CONN] таймер -> автосохранение (5000 мс)
+18:31:45.752 DEBUG [TIMER] таймер запущен, интервал 5000 мс
+18:31:45.752 DEBUG [CHART] категорий: 0, всего: 0,00 ₽
+18:31:45.752 DEBUG [CREATE] MainWindow (этап 9: фоновый импорт CSV в QThread)
+18:31:45.752 DEBUG [MODEL] TransactionModel + TransactionFilterProxy + TransactionDelegate
+18:31:45.752 DEBUG [CHART] ExpenseChartWidget подключён к модели
+18:31:45.753 DEBUG [RESIZE] окно 1180 x 980 | панели: QList(47, 47)
+18:31:45.763 INFO [CHECK OK] элементы интерфейса найдены
+18:31:45.763 DEBUG [CHART] категорий: 0, всего: 0,00 ₽
+18:31:45.763 DEBUG [CHART] категорий: 0, всего: 0,00 ₽
+18:31:45.765 INFO [CHECK OK] 01: импорт не запущен
+18:31:45.765 INFO [CHECK OK] 01: кнопка отмены недоступна
+18:31:45.800 INFO [SHOT] /home/master/учёба/Для_гита/Сквозной_проект/Этап_9_Фоновый_импорт/скриншоты/01_main.png (1180×980)
+18:31:45.801 INFO [CHECK OK] 01_main.png сохранён
+18:31:45.801 INFO === 02_generate: QtConcurrent::run ===
+18:31:45.801 DEBUG [GEN] старт генерации: /tmp/finance_import_demo.csv
+18:31:45.850 INFO [GEN] готово: /tmp/finance_import_demo.csv (12.5 МБ)
+18:31:45.855 INFO [CHECK OK] 02: демо-CSV сгенерирован
+18:31:45.855 INFO [CHECK OK] 02: файл больше 10 МБ (12.5 МБ)
+18:31:45.892 INFO [SHOT] /home/master/учёба/Для_гита/Сквозной_проект/Этап_9_Фоновый_импорт/скриншоты/02_generate.png (1180×980)
+18:31:45.892 INFO [CHECK OK] 02_generate.png сохранён
+18:31:45.892 INFO === 03_import: прогресс из worker'а ===
+18:31:45.929 DEBUG [SPIN] start
+18:31:45.930 DEBUG [GUI] старт импорта: /tmp/finance_import_demo.csv
+18:31:45.930 DEBUG [WORKER] importFile() выполняется в потоке 0x7e84cfd506c0 | файл: /tmp/finance_import_demo.csv
+18:31:45.930 DEBUG [GUI] импорт progress 0 в потоке 0x7e84d4e29840
+18:31:46.020 INFO [CHECK OK] 03: импорт идёт, прогресс между 2% и 95%
+18:31:46.024 DEBUG [CHART] категорий: 0, всего: 0,00 ₽
+18:31:46.024 DEBUG [CHART] категорий: 0, всего: 0,00 ₽
+18:31:46.025 INFO [CHECK OK] 03: поле поиска приняло ввод во время импорта — GUI жив
+18:31:46.060 INFO [SHOT] /home/master/учёба/Для_гита/Сквозной_проект/Этап_9_Фоновый_импорт/скриншоты/03_import.png (1180×980)
+18:31:46.061 INFO [CHECK OK] 03_import.png сохранён
+18:31:46.061 INFO === 04_snapshot: topCategories() из GUI-потока ===
+18:31:46.061 DEBUG [GUI] снимок топ-категорий получен под мьютексом
+18:31:46.062 DEBUG [SPIN] stop
+18:31:46.063 INFO [CHECK OK] 04: снимок топ-категорий получен во время импорта
+18:31:46.063 INFO [CHECK OK] 04: в логе подтверждение снимка под мьютексом
+18:31:46.100 INFO [SHOT] /home/master/учёба/Для_гита/Сквозной_проект/Этап_9_Фоновый_импорт/скриншоты/04_snapshot.png (1180×980)
+18:31:46.100 INFO [CHECK OK] 04_snapshot.png сохранён
+18:31:46.100 DEBUG [CHART] категорий: 0, всего: 0,00 ₽
+18:31:46.103 INFO === 05_done: finished, партия добавлена в модель ===
+18:31:46.370 DEBUG [GUI] импорт progress 10 в потоке 0x7e84d4e29840
+18:31:46.808 DEBUG [GUI] импорт progress 20 в потоке 0x7e84d4e29840
+18:31:47.239 DEBUG [GUI] импорт progress 30 в потоке 0x7e84d4e29840
+18:31:47.666 DEBUG [GUI] импорт progress 40 в потоке 0x7e84d4e29840
+18:31:48.096 DEBUG [GUI] импорт progress 50 в потоке 0x7e84d4e29840
+18:31:48.536 DEBUG [GUI] импорт progress 60 в потоке 0x7e84d4e29840
+18:31:48.982 DEBUG [GUI] импорт progress 70 в потоке 0x7e84d4e29840
+18:31:49.417 DEBUG [GUI] импорт progress 80 в потоке 0x7e84d4e29840
+18:31:49.851 DEBUG [GUI] импорт progress 90 в потоке 0x7e84d4e29840
+18:31:50.273 DEBUG [WORKER] готово: импортировано 40000, пропущено 0, мс 4343
+18:31:50.274 DEBUG [GUI] импорт progress 100 в потоке 0x7e84d4e29840
+18:31:50.274 DEBUG [GUI] импорт progress 100 в потоке 0x7e84d4e29840
+18:31:50.309 DEBUG [CHART] категорий: 6, всего: 3 797 960,00 ₽
+18:31:50.314 DEBUG [CHART] категорий: 6, всего: 3 797 960,00 ₽
+18:31:50.314 DEBUG [MODEL] addExpenses: 40000
+18:31:50.318 DEBUG [CHART] категорий: 6, всего: 3 797 960,00 ₽
+18:31:50.318 DEBUG [IMPORT] Импортировано 40000, пропущено 0, время 4343 мс
+18:31:50.319 DEBUG [NOTIFY] показ: slide 350, hold 2600, fade 350 мс
+18:31:50.330 INFO [CHECK OK] 05: импорт завершён, в модели 40000 строк
+18:31:50.330 INFO [CHECK OK] 05: статус показывает итог импорта
+18:31:50.330 INFO [CHECK OK] 05: worker записал итог импорта
+18:31:50.330 INFO [CHECK OK] 05: импорт выполнялся в рабочем потоке
+18:31:50.502 DEBUG [TIMER] тик автосохранения
+18:31:50.811 DEBUG [SAVE] строк модели: 40000 -> "/home/master/учёба/screenshots/tools/skvoznoy/build/finance_data.json"
+18:31:50.814 DEBUG [SPIN] stop
+18:31:50.814 INFO [THREAD] worker 0x7e84cfd506c0, GUI 0x7e84d4e29840
+18:31:50.814 INFO [CHECK OK] 05: worker и GUI — разные потоки
+18:31:50.854 INFO [SHOT] /home/master/учёба/Для_гита/Сквозной_проект/Этап_9_Фоновый_импорт/скриншоты/05_done.png (1180×980)
+18:31:50.854 INFO [CHECK OK] 05_done.png сохранён
+18:31:50.854 INFO === 06_cancelled: отмена прямым потокобезопасным вызовом ===
+18:31:50.870 DEBUG [SPIN] start
+18:31:50.875 DEBUG [GUI] старт импорта: /tmp/finance_import_demo.csv
+18:31:50.875 DEBUG [WORKER] importFile() выполняется в потоке 0x7e84cfd506c0 | файл: /tmp/finance_import_demo.csv
+18:31:50.876 DEBUG [GUI] импорт progress 0 в потоке 0x7e84d4e29840
+18:31:50.968 INFO [CHECK OK] 06: импорт перезапущен
+18:31:50.968 DEBUG [WORKER] флаг отмены выставлен из потока 0x7e84d4e29840
+18:31:50.969 DEBUG [GUI] запрошена отмена импорта
+18:31:50.987 DEBUG [WORKER] отмена на 2%
+18:31:50.991 DEBUG [IMPORT] отменено, интерфейс свободен
+18:31:50.991 DEBUG [NOTIFY] показ: slide 350, hold 2000, fade 350 мс
+18:31:50.996 INFO [CHECK OK] 06: импорт отменён
+18:31:50.996 INFO [CHECK OK] 06: worker сам сообщил об отмене
+18:31:50.996 INFO [CHECK OK] 06: частичные данные не попали в модель
+18:31:51.291 DEBUG [SPIN] stop
+18:31:51.486 INFO [SHOT] /home/master/учёба/Для_гита/Сквозной_проект/Этап_9_Фоновый_импорт/скриншоты/06_cancelled.png (1180×980)
+18:31:51.486 INFO [CHECK OK] 06_cancelled.png сохранён
+18:31:51.486 INFO === 07_error: пустой CSV -> errorOccurred ===
+18:31:51.521 DEBUG [SPIN] start
+18:31:51.521 DEBUG [GUI] старт импорта: /tmp/finance_empty.csv
+18:31:51.521 DEBUG [WORKER] importFile() выполняется в потоке 0x7e84cfd506c0 | файл: /tmp/finance_empty.csv
+18:31:51.521 DEBUG [IMPORT][ERROR] Файл пуст: /tmp/finance_empty.csv
+18:31:51.521 DEBUG [NOTIFY] показ: slide 350, hold 2600, fade 350 мс
+18:31:51.569 INFO [CHECK OK] 07: ошибка «Файл пуст» показана
+18:31:51.569 INFO [CHECK OK] 07: после ошибки интерфейс свободен
+18:31:51.604 INFO [SHOT] /home/master/учёба/Для_гита/Сквозной_проект/Этап_9_Фоновый_импорт/скриншоты/07_error.png (1180×980)
+18:31:51.604 INFO [CHECK OK] 07_error.png сохранён
+18:31:51.614 DEBUG [SHUTDOWN] cancel -> quit -> wait
+18:31:51.615 DEBUG [WORKER] флаг отмены выставлен из потока 0x7e84d4e29840
+18:31:51.854 DEBUG [SAVE] строк модели: 40000 -> "/home/master/учёба/screenshots/tools/skvoznoy/build/finance_data.json"
+18:31:51.854 DEBUG [CLOSE] сохранено -> accept()
+18:31:51.854 DEBUG [DESTROY] MainWindow: модель, view и делегат удалятся по дереву QObject
+18:31:51.858 INFO === Сценарий завершён: проверок 27, ошибок 0 ===

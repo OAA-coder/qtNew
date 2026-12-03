@@ -1,0 +1,81 @@
+18:04:43.033 INFO === Сценарий скриншотов ЛР11: PhoneBook ===
+18:04:43.033 INFO [ENV] Qt 6.12.1, platform: offscreen, data: /home/master/.qttest/share/University/PhoneBook
+18:04:43.042 DEBUG [DB] база открыта: /home/master/.qttest/share/University/PhoneBook/phonebook.db
+18:04:43.062 DEBUG [INIT] телефонная книга готова, строк: 5
+18:04:43.067 INFO [CHECK OK] все элементы интерфейса найдены
+18:04:43.067 INFO [CHECK OK] таблица построена на QSqlTableModel
+18:04:43.067 INFO === 01_main: база создана, схема и посев выполнены ===
+18:04:43.067 INFO [CHECK OK] 01: в базе 5 стартовых контактов
+18:04:43.067 INFO [CHECK OK] 01: модель показывает 5 строк
+18:04:43.067 INFO [CHECK OK] 01: показан путь к файлу базы
+18:04:43.067 INFO [CHECK OK] 01: в журнале [INIT]
+18:04:43.088 INFO [SHOT] /home/master/учёба/Для_гита/ЛР11_Телефонная_книга_SQLite/скриншоты/01_main.png (980×700)
+18:04:43.088 INFO [CHECK OK] 01_main.png сохранён
+18:04:43.088 INFO === 02_edit_dirty: правка ячейки при OnManualSubmit ===
+18:04:43.088 INFO [CHECK OK] 02: до правки несохранённых изменений нет
+18:04:43.089 INFO [CHECK OK] 02: модель показывает несохранённую правку
+18:04:43.089 INFO [CHECK OK] 02: статус «несохранённые правки: есть»
+18:04:43.111 INFO [SHOT] /home/master/учёба/Для_гита/ЛР11_Телефонная_книга_SQLite/скриншоты/02_edit_dirty.png (980×700)
+18:04:43.111 INFO [CHECK OK] 02_edit_dirty.png сохранён
+18:04:43.111 INFO === 03_submitted: submitAll записал правку ===
+18:04:43.116 DEBUG [SUBMIT] правки записаны в базу
+18:04:43.118 INFO [CHECK OK] 03: после submitAll правок нет
+18:04:43.118 INFO [CHECK OK] 03: новое значение читается из модели
+18:04:43.118 INFO [CHECK OK] 03: в журнале [SUBMIT]
+18:04:43.137 INFO [SHOT] /home/master/учёба/Для_гита/ЛР11_Телефонная_книга_SQLite/скриншоты/03_submitted.png (980×700)
+18:04:43.137 INFO [CHECK OK] 03_submitted.png сохранён
+18:04:43.137 INFO === delete: removeRows + submitAll с подтверждением ===
+18:04:43.196 DEBUG [DELETE] удалено строк: 1
+18:04:43.197 INFO [CHECK OK] удаление через модель уменьшило число строк на 1
+18:04:43.197 INFO [CHECK OK] в журнале [DELETE]
+18:04:43.197 INFO === 04_search_filter: setFilter на стороне SQLite ===
+18:04:43.197 DEBUG [FILTER] name LIKE '%Петрова%'
+18:04:43.198 INFO [CHECK OK] 04: поиск по имени оставил одну строку
+18:04:43.198 INFO [CHECK OK] 04: в журнале текст условия фильтра
+18:04:43.216 INFO [SHOT] /home/master/учёба/Для_гита/ЛР11_Телефонная_книга_SQLite/скриншоты/04_search_filter.png (980×700)
+18:04:43.216 INFO [CHECK OK] 04_search_filter.png сохранён
+18:04:43.216 DEBUG [FILTER] name LIKE '%Петрова%' AND grp = 'Работа'
+18:04:43.217 INFO [CHECK OK] 04: группа и имя объединены через AND
+18:04:43.217 INFO [CHECK OK] 04: в журнале два условия через AND
+18:04:43.217 DEBUG [FILTER] grp = 'Работа'
+18:04:43.218 INFO [CHECK OK] 04: без поиска группа «Работа» оставляет две строки
+18:04:43.218 DEBUG [FILTER] снят
+18:04:43.218 INFO === 05_duplicate: параметризованный INSERT и UNIQUE ===
+18:04:43.264 DEBUG [ERROR] Такой телефон уже есть в книге: +79001112233
+18:04:43.314 INFO [CHECK OK] 05: дубликат телефона не добавился — число строк не изменилось
+18:04:43.314 INFO [CHECK OK] 05: показано понятное сообщение о дубликате
+18:04:43.335 INFO [SHOT] /home/master/учёба/Для_гита/ЛР11_Телефонная_книга_SQLite/скриншоты/05_duplicate.png (980×700)
+18:04:43.335 INFO [CHECK OK] 05_duplicate.png сохранён
+18:04:43.335 INFO === 06_bulk: transaction + bindValue по индексам ===
+18:04:43.342 DEBUG [TRANSACTION] пакет зафиксирован: было 4, стало 7
+18:04:43.344 INFO [CHECK OK] 06: пакет из трёх строк зафиксирован
+18:04:43.344 INFO [CHECK OK] 06: в журнале [TRANSACTION]
+18:04:43.366 INFO [SHOT] /home/master/учёба/Для_гита/ЛР11_Телефонная_книга_SQLite/скриншоты/06_bulk.png (980×700)
+18:04:43.366 INFO [CHECK OK] 06_bulk.png сохранён
+18:04:43.366 INFO === 07_rollback: сбой в середине пакета = полный откат ===
+18:04:43.366 DEBUG [ROLLBACK] отказ: Откат пакета: UNIQUE constraint failed: contacts.phone Unable to fetch row
+18:04:43.366 DEBUG [ROLLBACK] строк было 7, стало 7 — база не изменилась
+18:04:43.369 INFO [CHECK OK] 07: после отказа по UNIQUE число строк не изменилось
+18:04:43.369 INFO [CHECK OK] 07: в журнале [ROLLBACK] отказ
+18:04:43.369 INFO [CHECK OK] 07: в журнале доказательство атомарности
+18:04:43.392 INFO [SHOT] /home/master/учёба/Для_гита/ЛР11_Телефонная_книга_SQLite/скриншоты/07_rollback.png (980×700)
+18:04:43.392 INFO [CHECK OK] 07_rollback.png сохранён
+18:04:43.392 INFO === 08_schema_error: запрос к несуществующей таблице ===
+18:04:43.392 DEBUG [SCHEMA] тип ошибки: 2
+18:04:43.392 DEBUG [SCHEMA] текст: no such table: no_such_table Unable to execute statement
+18:04:43.414 INFO [CHECK OK] 08: QSqlError разобран на тип и текст
+18:04:43.437 INFO [SHOT] /home/master/учёба/Для_гита/ЛР11_Телефонная_книга_SQLite/скриншоты/08_schema_error.png (980×700)
+18:04:43.437 INFO [CHECK OK] 08_schema_error.png сохранён
+18:04:43.437 INFO [HARNESS] строк до перезапуска: 7
+18:04:43.437 DEBUG [DB] соединение закрыто и удалено: phonebook
+18:04:43.437 INFO === 09_restart: данные сохранились в SQLite ===
+18:04:43.438 DEBUG [DB] база открыта: /home/master/.qttest/share/University/PhoneBook/phonebook.db
+18:04:43.438 DEBUG [INIT] телефонная книга готова, строк: 7
+18:04:43.440 INFO [CHECK OK] 09: после перезапуска в базе те же 7 строк
+18:04:43.440 INFO [CHECK OK] 09: журнал нового запуска показывает 7 строк
+18:04:43.441 INFO [CHECK OK] 09: соединение открыто повторно
+18:04:43.441 INFO [CHECK OK] 09: статус посчитан по базе
+18:04:43.461 INFO [SHOT] /home/master/учёба/Для_гита/ЛР11_Телефонная_книга_SQLite/скриншоты/09_restart.png (980×700)
+18:04:43.461 INFO [CHECK OK] 09_restart.png сохранён
+18:04:43.462 DEBUG [DB] соединение закрыто и удалено: phonebook
+18:04:43.462 INFO === Сценарий завершён: проверок 40, ошибок 0 ===

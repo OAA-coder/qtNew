@@ -1,0 +1,127 @@
+18:31:54.227 INFO === Скриншоты сквозного проекта, этап 11 ===
+18:31:54.227 INFO [ENV] Qt 6.12.1, SQL drivers: QSQLITE, QPSQL
+18:31:54.237 DEBUG [CREATE] SpinnerWidget (angle зарегистрирован MOC)
+18:31:54.242 DEBUG [CREATE] NotificationWidget
+18:31:54.242 DEBUG [CREATE] AmountFilter (сумма: цифры + один разделитель)
+18:31:54.242 DEBUG [FILTER] AmountFilter установлен на amountEdit
+18:31:54.242 DEBUG [CREATE] HotkeyFilter (Ctrl+F на уровне приложения)
+18:31:54.242 DEBUG [HOTKEY] Ctrl+S — сохранить, Ctrl+N — новый расход, Ctrl+F — поиск
+18:31:54.242 DEBUG [WORKER] CsvImportWorker создан в потоке 0x7d5796ecd840
+18:31:54.242 DEBUG [IMPORT] рабочий поток запущен
+18:31:54.243 DEBUG [WATCH] наблюдение за файлом проекта: "/home/master/.qttest/share/Student/FinanceTracker/finance_project.json"
+18:31:54.243 DEBUG [DB] база открыта: /home/master/.qttest/share/Student/FinanceTracker/finance.db
+18:31:54.263 DEBUG [MODEL] источник данных: SQLite
+18:31:54.276 DEBUG [MIGRATE] JSON -> SQLite: /home/master/.qttest/share/Student/FinanceTracker/finance_project.json (3 операций)
+18:31:54.277 DEBUG [CHART] категорий: 3, всего: 7 730,50 ₽
+18:31:54.277 DEBUG [CHART] категорий: 3, всего: 7 730,50 ₽
+18:31:54.277 DEBUG [MODEL] загружено из базы строк: 3
+18:31:54.277 DEBUG [CHART] категорий: 3, всего: 7 730,50 ₽
+18:31:54.277 DEBUG [CHART] категорий: 3, всего: 7 730,50 ₽
+18:31:54.277 DEBUG [LOAD] SQLite: 3 операций, файл /home/master/.qttest/share/Student/FinanceTracker/finance.db
+18:31:54.277 DEBUG [CONN] expenseAdded -> обработчик A (статус)
+18:31:54.278 DEBUG [CONN] динамических соединений категорий: 5
+18:31:54.278 DEBUG [CONN] таймер -> автосохранение (5000 мс)
+18:31:54.278 DEBUG [TIMER] таймер запущен, интервал 5000 мс
+18:31:54.278 DEBUG [CHART] категорий: 3, всего: 7 730,50 ₽
+18:31:54.278 DEBUG [CREATE] MainWindow (этап 11: SQLite как основное хранилище)
+18:31:54.278 DEBUG [MODEL] TransactionModel + TransactionFilterProxy + TransactionDelegate
+18:31:54.278 DEBUG [CHART] ExpenseChartWidget подключён к модели
+18:31:54.280 DEBUG [RESIZE] окно 1180 x 1040 | панели: QList(47, 47)
+18:31:54.292 INFO [CHECK OK] подготовлен JSON этапа 10
+18:31:54.292 INFO [CHECK OK] элементы интерфейса найдены
+18:31:54.292 INFO [CHECK OK] 01: JSON мигрирован в SQLite
+18:31:54.292 INFO [CHECK OK] 01: файл finance.db создан в AppData
+18:31:54.292 INFO [CHECK OK] 01: три операции загружены из базы
+18:31:54.292 INFO [CHECK OK] 01: статус показывает SQLite
+18:31:54.333 INFO [SHOT] /home/master/учёба/Для_гита/Сквозной_проект/Этап_11_SQLite/скриншоты/01_main.png (1180×1040)
+18:31:54.334 INFO [CHECK OK] 01_main.png сохранён
+18:31:54.334 INFO === 02_sql_dialog: QSqlTableModel + QTableView ===
+18:31:54.335 DEBUG [SQL] диалог открыт, соединение: "financetracker"
+18:31:54.336 DEBUG [SQL] диалог открыт: "/home/master/.qttest/share/Student/FinanceTracker/finance.db"
+18:31:54.341 INFO [CHECK OK] 02: SQL-диалог открыт
+18:31:54.341 INFO [CHECK OK] 02: элементы диалога найдены
+18:31:54.341 INFO [CHECK OK] 02: модель показывает три строки
+18:31:54.359 INFO [SHOT] /home/master/учёба/Для_гита/Сквозной_проект/Этап_11_SQLite/скриншоты/02_sql_dialog.png (980×560)
+18:31:54.359 INFO [CHECK OK] 02_sql_dialog.png сохранён
+18:31:54.359 INFO === 03_dirty: OnManualSubmit ===
+18:31:54.360 INFO [CHECK OK] 03: модель сообщает о несохранённой правке
+18:31:54.360 INFO [CHECK OK] 03: статус «несохранённые правки: есть»
+18:31:54.376 INFO [SHOT] /home/master/учёба/Для_гита/Сквозной_проект/Этап_11_SQLite/скриншоты/03_dirty.png (980×560)
+18:31:54.376 INFO [CHECK OK] 03_dirty.png сохранён
+18:31:54.376 INFO === 04_submit: submitAll + перечитывание ===
+18:31:54.382 DEBUG [SQL] submitAll выполнен
+18:31:54.383 DEBUG [CHART] категорий: 3, всего: 7 730,50 ₽
+18:31:54.384 DEBUG [CHART] категорий: 3, всего: 7 730,50 ₽
+18:31:54.384 DEBUG [MODEL] загружено из базы строк: 3
+18:31:54.384 DEBUG [CHART] категорий: 3, всего: 7 730,50 ₽
+18:31:54.384 DEBUG [CHART] категорий: 3, всего: 7 730,50 ₽
+18:31:54.384 DEBUG [CHART] категорий: 3, всего: 7 730,50 ₽
+18:31:54.387 INFO [CHECK OK] 04: после submitAll правок нет
+18:31:54.387 INFO [CHECK OK] 04: новое значение записано в SQLite
+18:31:54.387 INFO [CHECK OK] 04: статус подтверждает запись
+18:31:54.404 INFO [SHOT] /home/master/учёба/Для_гита/Сквозной_проект/Этап_11_SQLite/скриншоты/04_submit.png (980×560)
+18:31:54.404 INFO [CHECK OK] 04_submit.png сохранён
+18:31:54.404 INFO === 05_filter: setFilter на стороне SQLite ===
+18:31:54.404 DEBUG [SQL] фильтр: "category LIKE 'Жильё%' OR note LIKE 'Жильё%'"
+18:31:54.405 INFO [CHECK OK] 05: фильтр оставил одну строку
+18:31:54.421 INFO [SHOT] /home/master/учёба/Для_гита/Сквозной_проект/Этап_11_SQLite/скриншоты/05_filter.png (980×560)
+18:31:54.421 INFO [CHECK OK] 05_filter.png сохранён
+18:31:54.421 DEBUG [SQL] фильтр: ""
+18:31:54.422 INFO === 06_rollback: NOT NULL + rollback ===
+18:31:54.423 DEBUG [ROLLBACK] первая вставка: ок, вторая: отказ; строк было 3, стало 3 — база не изменилась | NOT NULL constraint failed: expenses.category Unable to fetch row
+18:31:54.424 INFO [CHECK OK] 06: транзакция откатилась, число строк не изменилось
+18:31:54.424 INFO [CHECK OK] 06: статус содержит [ROLLBACK]
+18:31:54.439 INFO [SHOT] /home/master/учёба/Для_гита/Сквозной_проект/Этап_11_SQLite/скриншоты/06_rollback.png (980×560)
+18:31:54.439 INFO [CHECK OK] 06_rollback.png сохранён
+18:31:54.439 INFO === 07_schema_error: QSqlError ===
+18:31:54.439 DEBUG [SCHEMA] тип: 2, текст: no such table: no_such_table Unable to execute statement
+18:31:54.464 INFO [CHECK OK] 07: статус содержит тип и текст ошибки схемы
+18:31:54.481 INFO [SHOT] /home/master/учёба/Для_гита/Сквозной_проект/Этап_11_SQLite/скриншоты/07_schema_error.png (980×560)
+18:31:54.481 INFO [CHECK OK] 07_schema_error.png сохранён
+18:31:54.481 INFO === 08_restart: данные остались в SQLite ===
+18:31:54.514 DEBUG [SHUTDOWN] cancel -> quit -> wait
+18:31:54.514 DEBUG [WORKER] флаг отмены выставлен из потока 0x7d5796ecd840
+18:31:54.516 DEBUG [BACKUP] JSON: 3 строк -> /home/master/.qttest/share/Student/FinanceTracker/finance_project.json
+18:31:54.516 DEBUG [CLOSE] сохранено -> accept()
+18:31:54.517 DEBUG [WATCH] файл проекта изменён извне: /home/master/.qttest/share/Student/FinanceTracker/finance_project.json
+18:31:54.517 DEBUG [WATCH] наблюдение за файлом проекта восстановлено
+18:31:54.517 INFO [CHECK OK] 08: окно закрыто
+18:31:54.517 DEBUG [DESTROY] MainWindow: модель, view и делегат удалятся по дереву QObject
+18:31:54.517 DEBUG [DB] соединение закрыто и удалено: financetracker
+18:31:54.519 DEBUG [CREATE] SpinnerWidget (angle зарегистрирован MOC)
+18:31:54.523 DEBUG [CREATE] NotificationWidget
+18:31:54.523 DEBUG [CREATE] AmountFilter (сумма: цифры + один разделитель)
+18:31:54.523 DEBUG [FILTER] AmountFilter установлен на amountEdit
+18:31:54.523 DEBUG [CREATE] HotkeyFilter (Ctrl+F на уровне приложения)
+18:31:54.523 DEBUG [HOTKEY] Ctrl+S — сохранить, Ctrl+N — новый расход, Ctrl+F — поиск
+18:31:54.523 DEBUG [WORKER] CsvImportWorker создан в потоке 0x7d5796ecd840
+18:31:54.523 DEBUG [IMPORT] рабочий поток запущен
+18:31:54.523 DEBUG [WATCH] наблюдение за файлом проекта: "/home/master/.qttest/share/Student/FinanceTracker/finance_project.json"
+18:31:54.523 DEBUG [DB] база открыта: /home/master/.qttest/share/Student/FinanceTracker/finance.db
+18:31:54.523 DEBUG [MODEL] источник данных: SQLite
+18:31:54.524 DEBUG [CHART] категорий: 3, всего: 7 730,50 ₽
+18:31:54.524 DEBUG [CHART] категорий: 3, всего: 7 730,50 ₽
+18:31:54.524 DEBUG [MODEL] загружено из базы строк: 3
+18:31:54.524 DEBUG [CHART] категорий: 3, всего: 7 730,50 ₽
+18:31:54.524 DEBUG [CHART] категорий: 3, всего: 7 730,50 ₽
+18:31:54.524 DEBUG [LOAD] SQLite: 3 операций, файл /home/master/.qttest/share/Student/FinanceTracker/finance.db
+18:31:54.524 DEBUG [CONN] expenseAdded -> обработчик A (статус)
+18:31:54.524 DEBUG [CONN] динамических соединений категорий: 5
+18:31:54.524 DEBUG [CONN] таймер -> автосохранение (5000 мс)
+18:31:54.524 DEBUG [TIMER] таймер запущен, интервал 5000 мс
+18:31:54.524 DEBUG [CHART] категорий: 3, всего: 7 730,50 ₽
+18:31:54.524 DEBUG [CREATE] MainWindow (этап 11: SQLite как основное хранилище)
+18:31:54.524 DEBUG [MODEL] TransactionModel + TransactionFilterProxy + TransactionDelegate
+18:31:54.524 DEBUG [CHART] ExpenseChartWidget подключён к модели
+18:31:54.525 DEBUG [RESIZE] окно 1180 x 1040 | панели: QList(47, 47)
+18:31:54.531 INFO [CHECK OK] 08: после перезапуска в модели три операции
+18:31:54.531 INFO [CHECK OK] 08: правка из SQL-диалога видна после перезапуска
+18:31:54.531 INFO [CHECK OK] 08: в логе загрузка из SQLite
+18:31:54.573 INFO [SHOT] /home/master/учёба/Для_гита/Сквозной_проект/Этап_11_SQLite/скриншоты/08_restart.png (1180×1040)
+18:31:54.573 INFO [CHECK OK] 08_restart.png сохранён
+18:31:54.576 DEBUG [SHUTDOWN] cancel -> quit -> wait
+18:31:54.576 DEBUG [WORKER] флаг отмены выставлен из потока 0x7d5796ecd840
+18:31:54.576 DEBUG [CLOSE] выход без сохранения -> accept()
+18:31:54.576 DEBUG [DESTROY] MainWindow: модель, view и делегат удалятся по дереву QObject
+18:31:54.576 DEBUG [DB] соединение закрыто и удалено: financetracker
+18:31:54.578 INFO === Сценарий завершён: проверок 30, ошибок 0 ===

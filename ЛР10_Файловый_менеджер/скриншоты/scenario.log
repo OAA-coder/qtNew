@@ -1,0 +1,90 @@
+18:04:42.212 INFO === Сценарий скриншотов ЛР10: FileManagerDemo ===
+18:04:42.212 INFO [ENV] Qt 6.12.1, platform: offscreen, sandbox: /tmp/lr10_demo_sandbox
+18:04:42.212 INFO [ENV] каталог данных приложения: /home/master/.qttest/share/University/FileManagerDemo
+18:04:42.223 DEBUG [PROJECT] автосохранение не найдено, проект пуст
+18:04:42.224 DEBUG [WATCH] наблюдение за каталогом: /home/master
+18:04:42.224 DEBUG [INIT] каталог данных: /home/master/.qttest/share/University/FileManagerDemo
+18:04:42.230 INFO [CHECK OK] все элементы интерфейса найдены
+18:04:42.230 INFO [CHECK OK] дерево построено на QFileSystemModel
+18:04:42.235 INFO [CHECK OK] песочница прочитана моделью (есть файлы и каталог)
+18:04:42.236 DEBUG [WATCH] наблюдение за каталогом: /tmp/lr10_demo_sandbox
+18:04:42.237 INFO === 01_main: дерево песочницы, метаданные корня ===
+18:04:42.237 INFO [CHECK OK] 01: путь выбранного объекта — корень песочницы
+18:04:42.237 INFO [CHECK OK] 01: у представления задан корень песочницы
+18:04:42.260 INFO [SHOT] /home/master/учёба/Для_гита/ЛР10_Файловый_менеджер/скриншоты/01_main.png (1080×720)
+18:04:42.260 INFO [CHECK OK] 01_main.png сохранён
+18:04:42.261 INFO === 02_metadata / 03_preview: QFileInfo + QStorageInfo + QTextStream ===
+18:04:42.262 INFO [CHECK OK] 02: панель метаданных показывает имя файла
+18:04:42.262 INFO [CHECK OK] 02: панель показывает права доступа
+18:04:42.262 INFO [CHECK OK] 02: панель показывает свободное место на томе
+18:04:42.287 INFO [SHOT] /home/master/учёба/Для_гита/ЛР10_Файловый_менеджер/скриншоты/02_metadata.png (1080×720)
+18:04:42.287 INFO [CHECK OK] 02_metadata.png сохранён
+18:04:42.287 DEBUG [TEXT] прочитано строк: 3
+18:04:42.288 INFO [CHECK OK] 02: просмотр текста прочитал файл через QTextStream
+18:04:42.288 INFO [CHECK OK] 02: кириллица прочитана без потерь
+18:04:42.288 INFO [CHECK OK] 03: в журнале [TEXT] прочитано строк
+18:04:42.311 INFO [SHOT] /home/master/учёба/Для_гита/ЛР10_Файловый_менеджер/скриншоты/03_preview.png (1080×720)
+18:04:42.311 INFO [CHECK OK] 03_preview.png сохранён
+18:04:42.311 INFO === 04_mkdir_rename: QDir::mkpath и QFile::rename ===
+18:04:42.314 DEBUG [MKDIR] создан каталог: /tmp/lr10_demo_sandbox/Архив
+18:04:42.315 DEBUG [WATCH] каталог изменён извне: /tmp/lr10_demo_sandbox
+18:04:42.315 INFO [CHECK OK] 03: каталог «Архив» создан
+18:04:42.315 INFO [CHECK OK] 03: в журнале [MKDIR]
+18:04:42.316 DEBUG [WATCH] наблюдение за каталогом: /tmp/lr10_demo_sandbox/Архив
+18:04:42.365 DEBUG [RENAME] /tmp/lr10_demo_sandbox/Архив -> /tmp/lr10_demo_sandbox/Архив_2026
+18:04:42.365 INFO [CHECK OK] 03: каталог переименован в «Архив_2026»
+18:04:42.365 INFO [CHECK OK] 03: в журнале [RENAME]
+18:04:42.387 INFO [SHOT] /home/master/учёба/Для_гита/ЛР10_Файловый_менеджер/скриншоты/04_mkdir_rename.png (1080×720)
+18:04:42.387 INFO [CHECK OK] 04_mkdir_rename.png сохранён
+18:04:42.387 INFO === 05_copy_delete: QFile::copy + QDir/QFile::remove ===
+18:04:42.388 DEBUG [WATCH] наблюдение за каталогом: /tmp/lr10_demo_sandbox
+18:04:42.421 DEBUG [COPY] /tmp/lr10_demo_sandbox/notes.txt -> /tmp/lr10_demo_sandbox/copy_notes.txt
+18:04:42.421 DEBUG [WATCH] каталог изменён извне: /tmp/lr10_demo_sandbox
+18:04:42.421 INFO [CHECK OK] 04: файл скопирован в copy_notes.txt
+18:04:42.422 INFO [CHECK OK] 04: в журнале [COPY]
+18:04:42.465 DEBUG [DELETE] удалено: /tmp/lr10_demo_sandbox/copy_notes.txt
+18:04:42.466 DEBUG [WATCH] каталог изменён извне: /tmp/lr10_demo_sandbox
+18:04:42.466 INFO [CHECK OK] 04: копия удалена после подтверждения
+18:04:42.466 INFO [CHECK OK] 04: в журнале [DELETE]
+18:04:42.491 INFO [SHOT] /home/master/учёба/Для_гита/ЛР10_Файловый_менеджер/скриншоты/05_copy_delete.png (1080×720)
+18:04:42.492 INFO [CHECK OK] 05_copy_delete.png сохранён
+18:04:42.492 INFO === 06_project_json: добавление элементов и сохранение JSON ===
+18:04:42.614 DEBUG [PROJECT] добавлен элемент: Подготовить отчёт
+18:04:42.765 DEBUG [PROJECT] добавлен элемент: Сдать работу
+18:04:42.766 INFO [CHECK OK] 05: в проекте два элемента
+18:04:42.821 DEBUG [PROJECT] сохранён JSON: /tmp/lr10_demo_sandbox/project.json
+18:04:42.821 DEBUG [WATCH] каталог изменён извне: /tmp/lr10_demo_sandbox
+18:04:42.821 INFO [CHECK OK] 05: project.json сохранён
+18:04:42.821 INFO [CHECK OK] 05: в журнале [PROJECT] сохранён JSON
+18:04:42.821 INFO [CHECK OK] 05: в JSON есть поле версии формата
+18:04:42.821 INFO [CHECK OK] 05: в JSON есть кириллический заголовок
+18:04:42.845 INFO [SHOT] /home/master/учёба/Для_гита/ЛР10_Файловый_менеджер/скриншоты/06_project_json.png (1080×720)
+18:04:42.845 INFO [CHECK OK] 06_project_json.png сохранён
+18:04:42.845 INFO === 07_binary_error: чужой файл вместо .fmd ===
+18:04:42.869 DEBUG [ERROR] Это не файл проекта (не совпало магическое число)
+18:04:42.914 INFO [CHECK OK] 06: импорт чужого файла отклонён по магическому числу
+18:04:42.914 INFO [CHECK OK] 06: ошибка выведена в журнал
+18:04:42.937 INFO [SHOT] /home/master/учёба/Для_гита/ЛР10_Файловый_менеджер/скриншоты/07_binary_error.png (1080×720)
+18:04:42.937 INFO [CHECK OK] 07_binary_error.png сохранён
+18:04:42.937 INFO === 08_watch: QFileSystemWatcher видит изменение извне ===
+18:04:42.937 DEBUG [WATCH] каталог изменён извне: /tmp/lr10_demo_sandbox
+18:04:42.937 INFO [CHECK OK] 07: наблюдатель сообщил об изменении каталога
+18:04:42.961 INFO [SHOT] /home/master/учёба/Для_гита/ЛР10_Файловый_менеджер/скриншоты/08_watch.png (1080×720)
+18:04:42.961 INFO [CHECK OK] 08_watch.png сохранён
+18:04:42.964 DEBUG [PROJECT] автосохранение при закрытии: /home/master/.qttest/share/University/FileManagerDemo/project.json
+18:04:42.965 INFO [CHECK OK] окно закрыто
+18:04:42.965 INFO [CHECK OK] автосохранение в closeEvent создало project.json в каталоге данных
+18:04:42.965 INFO [CHECK OK] в журнале [PROJECT] автосохранение при закрытии
+18:04:42.965 DEBUG [DESTROY] MainWindow
+18:04:42.967 INFO === 09_restored: новый запуск восстановил проект и каталог ===
+18:04:42.968 DEBUG [PROJECT] восстановлен проект: /home/master/.qttest/share/University/FileManagerDemo/project.json
+18:04:42.969 DEBUG [WATCH] наблюдение за каталогом: /tmp/lr10_demo_sandbox
+18:04:42.969 DEBUG [INIT] каталог данных: /home/master/.qttest/share/University/FileManagerDemo
+18:04:42.973 INFO [CHECK OK] 08: оба элемента проекта восстановлены из JSON
+18:04:42.973 INFO [CHECK OK] 08: в журнале [PROJECT] восстановлен проект
+18:04:42.973 INFO [CHECK OK] 08: восстановлен и последний рабочий каталог
+18:04:42.998 INFO [SHOT] /home/master/учёба/Для_гита/ЛР10_Файловый_менеджер/скриншоты/09_restored.png (1080×720)
+18:04:42.998 INFO [CHECK OK] 09_restored.png сохранён
+18:04:43.001 DEBUG [PROJECT] автосохранение при закрытии: /home/master/.qttest/share/University/FileManagerDemo/project.json
+18:04:43.001 DEBUG [DESTROY] MainWindow
+18:04:43.007 INFO === Сценарий завершён: проверок 42, ошибок 0 ===

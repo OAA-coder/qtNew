@@ -1,0 +1,65 @@
+18:04:33.586 INFO === Сценарий скриншотов ЛР8: AnimationDemo ===
+18:04:33.587 INFO [ENV] Qt 6.12.1, platform: offscreen, output: /home/master/учёба/Для_гита/ЛР8_Анимации_свойств/скриншоты
+18:04:33.587 DEBUG [CREATE] SpinnerWidget (свойства angle/spinColor зарегистрированы MOC)
+18:04:33.587 DEBUG [CREATE] NotificationWidget
+18:04:33.596 DEBUG [INIT] Готово. Анимации тикают в цикле событий — GUI остаётся отзывчивым.
+18:04:33.599 INFO [CHECK OK] все элементы интерфейса найдены
+18:04:33.599 INFO === 01_main: сцена, панель, спиннер ещё невидим ===
+18:04:33.599 INFO [CHECK OK] 01: спиннер не вращается
+18:04:33.599 INFO [CHECK OK] 01: opacity спиннера 0 — старт через fade in
+18:04:33.613 INFO [SHOT] /home/master/учёба/Для_гита/ЛР8_Анимации_свойств/скриншоты/01_main.png (760×660)
+18:04:33.613 INFO [CHECK OK] 01_main.png сохранён
+18:04:33.613 INFO === 02_spinner: fade in + бесконечное вращение, ввод в поле-пробу ===
+18:04:33.613 DEBUG [SPIN] start (angle 0->360, Linear, loop=-1)
+18:04:33.613 DEBUG [FADE] fade in 300 мс
+18:04:33.614 DEBUG [SPIN] старт + fade in
+18:04:34.115 INFO [CHECK OK] 02: анимация angle запущена
+18:04:34.115 INFO [CHECK OK] 02: fade in довёл opacity до 1
+18:04:34.115 INFO [CHECK OK] 02: поле-проба приняло текст во время анимации — GUI жив
+18:04:34.115 INFO [CHECK OK] 02: в scenario.log [SPIN] start
+18:04:34.129 INFO [SHOT] /home/master/учёба/Для_гита/ЛР8_Анимации_свойств/скриншоты/02_spinner.png (760×660)
+18:04:34.129 INFO [CHECK OK] 02_spinner.png сохранён
+18:04:34.129 INFO === 03_color: анимация QColor-свойства spinColor ===
+18:04:34.130 DEBUG [COLOR] анимация spinColor -> #e74c3c
+18:04:34.524 INFO [SHOT] /home/master/учёба/Для_гита/ЛР8_Анимации_свойств/скриншоты/03_color.png (760×660)
+18:04:34.524 INFO [CHECK OK] 03_color.png сохранён (середина перехода)
+18:04:35.125 INFO [CHECK OK] 03: spinColor домешан до #e74c3c
+18:04:35.125 INFO [CHECK OK] 03: в журнале [COLOR]
+18:04:35.125 INFO === 04_geometry: стандартное свойство geometry, easing=OutBounce ===
+18:04:35.126 DEBUG [GEOM] geometry -> (576,120,140x140), easing=OutBounce
+18:04:35.607 INFO [CHECK OK] 04: бокс в движении (geometry между стартом и целью)
+18:04:35.607 INFO [CHECK OK] 04: в журнале выбранная кривая OutBounce
+18:04:35.622 INFO [SHOT] /home/master/учёба/Для_гита/ЛР8_Анимации_свойств/скриншоты/04_geometry.png (760×660)
+18:04:35.622 INFO [CHECK OK] 04_geometry.png сохранён
+18:04:36.223 INFO === 05_group: sequential(parallel(pos+size), pause, parallel) ===
+18:04:36.224 DEBUG [GROUP] sequential(parallel(pos+size), pause 500, parallel(обратно))
+18:04:36.574 INFO [CHECK OK] 05: в первой параллельной фазе бокс одновременно едет и меняет размер
+18:04:36.588 INFO [SHOT] /home/master/учёба/Для_гита/ЛР8_Анимации_свойств/скриншоты/05_group.png (760×660)
+18:04:36.588 INFO [CHECK OK] 05_group.png сохранён
+18:04:38.127 DEBUG [GROUP] последовательность завершена
+18:04:38.131 INFO [CHECK OK] 05: по finished() группы пришло [GROUP] последовательность завершена
+18:04:38.131 INFO === 06_notification: выезд из-за правой границы ===
+18:04:38.132 DEBUG [NOTIFY] показ: slide 400 мс, hold 1500 мс, fade 350 мс
+18:04:38.132 DEBUG [NOTIFY] уведомление запущено
+18:04:38.753 INFO [CHECK OK] 06: уведомление видно после выезда
+18:04:38.753 INFO [CHECK OK] 06: плашка доехала до правого верхнего угла
+18:04:38.767 INFO [SHOT] /home/master/учёба/Для_гита/ЛР8_Анимации_свойств/скриншоты/06_notification.png (760×660)
+18:04:38.767 INFO [CHECK OK] 06_notification.png сохранён
+18:04:40.384 DEBUG [NOTIFY] группа завершена, уведомление скрыто
+18:04:40.388 INFO [CHECK OK] 06: после fade уведомление скрыто
+18:04:40.388 INFO [CHECK OK] 06: в scenario.log [NOTIFY] группа завершена
+18:04:40.388 INFO === 07_dialog: плавное появление верхнеуровневого окна ===
+18:04:40.388 DEBUG [CREATE] FadeDialog
+18:04:40.389 DEBUG [DIALOG] fade in (windowOpacity 0->1)
+18:04:40.389 DEBUG [DIALOG] показан с fade in
+18:04:40.909 INFO [CHECK OK] 07: диалог показан
+18:04:40.910 INFO [CHECK OK] 07: windowOpacity доведён до 1
+18:04:40.910 INFO [CHECK OK] 07: в scenario.log [DIALOG] fade in
+18:04:40.937 INFO [SHOT] /home/master/учёба/Для_гита/ЛР8_Анимации_свойств/скриншоты/07_dialog.png (1250×718)
+18:04:40.937 INFO [CHECK OK] 07_dialog.png сохранён
+18:04:40.937 DEBUG [DIALOG] fade out (windowOpacity ->0)
+18:04:41.195 DEBUG [DIALOG] fade out завершён, диалог скрыт
+18:04:41.199 INFO [CHECK OK] 07: fade out скрыл диалог
+18:04:41.199 INFO [CHECK OK] 07: в scenario.log [DIALOG] fade out завершён
+18:04:41.199 DEBUG [DESTROY] MainWindow
+18:04:41.200 INFO === Сценарий завершён: проверок 29, ошибок 0 ===

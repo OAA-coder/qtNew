@@ -1,0 +1,133 @@
+18:31:51.891 INFO === Скриншоты сквозного проекта, этап 10 ===
+18:31:51.891 INFO [ENV] Qt 6.12.1, platform: offscreen
+18:31:51.891 INFO [ENV] AppData: /home/master/.qttest/share/Student/FinanceTracker, reports: /home/master/.qttest/share/Student/FinanceTracker/reports
+18:31:51.901 DEBUG [CREATE] SpinnerWidget (angle зарегистрирован MOC)
+18:31:51.907 DEBUG [CREATE] NotificationWidget
+18:31:51.907 DEBUG [CREATE] AmountFilter (сумма: цифры + один разделитель)
+18:31:51.907 DEBUG [FILTER] AmountFilter установлен на amountEdit
+18:31:51.907 DEBUG [CREATE] HotkeyFilter (Ctrl+F на уровне приложения)
+18:31:51.907 DEBUG [HOTKEY] Ctrl+S — сохранить, Ctrl+N — новый расход, Ctrl+F — поиск
+18:31:51.907 DEBUG [WORKER] CsvImportWorker создан в потоке 0x7c0238126840
+18:31:51.907 DEBUG [IMPORT] рабочий поток запущен
+18:31:51.908 DEBUG [CHART] категорий: 3, всего: 7 730,50 ₽
+18:31:51.908 DEBUG [CHART] категорий: 3, всего: 7 730,50 ₽
+18:31:51.908 DEBUG [MODEL] replaceAll: строк 3
+18:31:51.908 DEBUG [CHART] категорий: 3, всего: 7 730,50 ₽
+18:31:51.908 DEBUG [CHART] категорий: 3, всего: 7 730,50 ₽
+18:31:51.910 DEBUG [MIGRATE] /home/master/учёба/screenshots/tools/skvoznoy/build/finance_data.json -> /home/master/.qttest/share/Student/FinanceTracker/finance_project.json
+18:31:51.910 DEBUG [CONN] expenseAdded -> обработчик A (статус)
+18:31:51.911 DEBUG [CONN] динамических соединений категорий: 5
+18:31:51.911 DEBUG [CONN] таймер -> автосохранение (5000 мс)
+18:31:51.911 DEBUG [TIMER] таймер запущен, интервал 5000 мс
+18:31:51.911 DEBUG [CHART] категорий: 3, всего: 7 730,50 ₽
+18:31:51.911 DEBUG [CREATE] MainWindow (этап 10: файлы, JSON и QStandardPaths)
+18:31:51.911 DEBUG [MODEL] TransactionModel + TransactionFilterProxy + TransactionDelegate
+18:31:51.911 DEBUG [CHART] ExpenseChartWidget подключён к модели
+18:31:51.913 DEBUG [RESIZE] окно 1180 x 1040 | панели: QList(47, 47)
+18:31:51.923 INFO [CHECK OK] элементы интерфейса найдены
+18:31:51.923 INFO === 01_main: данные перенесены в AppData ===
+18:31:51.923 INFO [CHECK OK] 01: старый JSON мигрирован в каталог приложения
+18:31:51.923 INFO [CHECK OK] 01: finance_project.json создан в AppData
+18:31:51.923 INFO [CHECK OK] 01: три операции восстановлены из старого файла
+18:31:51.963 INFO [SHOT] /home/master/учёба/Для_гита/Сквозной_проект/Этап_10_Файлы_и_JSON/скриншоты/01_main.png (1180×1040)
+18:31:51.963 INFO [CHECK OK] 01_main.png сохранён
+18:31:51.963 INFO === 02_reports: QFileSystemModel + метаданные ===
+18:31:51.966 DEBUG [REPORTS] каталог отчётов: /home/master/.qttest/share/Student/FinanceTracker/reports
+18:31:51.966 DEBUG [REPORTS] открыт диалог: "/home/master/.qttest/share/Student/FinanceTracker/reports"
+18:31:51.971 INFO [CHECK OK] 02: диалог «Файлы отчётов» открыт
+18:31:51.971 INFO [CHECK OK] 02: элементы диалога найдены
+18:31:51.973 INFO [CHECK OK] 02: метаданные выбранного файла показаны
+18:31:51.973 INFO [CHECK OK] 02: права доступа показаны
+18:31:51.988 INFO [SHOT] /home/master/учёба/Для_гита/Сквозной_проект/Этап_10_Файлы_и_JSON/скриншоты/02_reports.png (900×560)
+18:31:51.988 INFO [CHECK OK] 02_reports.png сохранён
+18:31:51.988 INFO === 03_export_txt: отчёт в каталог reports ===
+18:31:51.988 DEBUG [EXPORT] TXT: /home/master/.qttest/share/Student/FinanceTracker/reports/report_20261203_183151.txt
+18:31:51.989 DEBUG [NOTIFY] показ: slide 350, hold 2200, fade 350 мс
+18:31:51.989 DEBUG [WATCH] reports: /home/master/.qttest/share/Student/FinanceTracker/reports
+18:31:51.989 INFO [CHECK OK] 03: создан один отчёт TXT
+18:31:51.990 INFO [CHECK OK] 03: в логе [EXPORT] TXT
+18:31:52.208 DEBUG [SPIN] stop
+18:31:52.492 INFO [CHECK OK] 03: заголовок отчёта на месте
+18:31:52.492 INFO [CHECK OK] 03: категории попали в отчёт
+18:31:52.533 INFO [SHOT] /home/master/учёба/Для_гита/Сквозной_проект/Этап_10_Файлы_и_JSON/скриншоты/03_export_txt.png (1180×1040)
+18:31:52.533 INFO [CHECK OK] 03_export_txt.png сохранён
+18:31:52.533 INFO === 04_backup_bin: QDataStream + магия ===
+18:31:52.537 DEBUG [BACKUP] BIN: /home/master/.qttest/share/Student/FinanceTracker/reports/backup_20261203_183152.ftr
+18:31:52.537 DEBUG [NOTIFY] показ: slide 350, hold 2200, fade 350 мс
+18:31:52.538 DEBUG [WATCH] reports: /home/master/.qttest/share/Student/FinanceTracker/reports
+18:31:52.538 INFO [CHECK OK] 04: создана одна резервная копия
+18:31:52.538 INFO [CHECK OK] 04: файл начинается с магического числа FT10
+18:31:52.538 INFO [CHECK OK] 04: в логе [BACKUP] BIN
+18:31:53.080 INFO [SHOT] /home/master/учёба/Для_гита/Сквозной_проект/Этап_10_Файлы_и_JSON/скриншоты/04_backup_bin.png (1180×1040)
+18:31:53.080 INFO [CHECK OK] 04_backup_bin.png сохранён
+18:31:53.080 INFO === 05_bin_error: чужой файл вместо .ftr ===
+18:31:53.096 DEBUG [BACKUP][ERROR] Это не файл FinanceTracker (не совпало магическое число)
+18:31:53.139 INFO [CHECK OK] 05: чужой файл отклонён по магическому числу
+18:31:53.139 INFO [CHECK OK] 05: текущие данные не пострадали
+18:31:53.177 INFO [SHOT] /home/master/учёба/Для_гита/Сквозной_проект/Этап_10_Файлы_и_JSON/скриншоты/05_bin_error.png (1180×1040)
+18:31:53.177 INFO [CHECK OK] 05_bin_error.png сохранён
+18:31:53.177 INFO === 06_file_ops: rename / mkdir / copy / delete ===
+18:31:53.215 DEBUG [REPORTS] rename "/home/master/.qttest/share/Student/FinanceTracker/reports/data.csv" "/home/master/.qttest/share/Student/FinanceTracker/reports/data_2026.csv"
+18:31:53.216 DEBUG [WATCH] reports: /home/master/.qttest/share/Student/FinanceTracker/reports
+18:31:53.216 INFO [CHECK OK] 06: data.csv переименован в data_2026.csv
+18:31:53.265 DEBUG [REPORTS] mkdir "/home/master/.qttest/share/Student/FinanceTracker/reports" "Архив2"
+18:31:53.265 DEBUG [WATCH] reports: /home/master/.qttest/share/Student/FinanceTracker/reports
+18:31:53.266 INFO [CHECK OK] 06: каталог «Архив2» создан
+18:31:53.323 DEBUG [REPORTS] copy "/home/master/.qttest/share/Student/FinanceTracker/reports/data_2026.csv" "/home/master/.qttest/share/Student/FinanceTracker/reports/copy_data.csv"
+18:31:53.325 DEBUG [WATCH] reports: /home/master/.qttest/share/Student/FinanceTracker/reports
+18:31:53.326 INFO [CHECK OK] 06: файл скопирован
+18:31:53.364 DEBUG [REPORTS] delete "/home/master/.qttest/share/Student/FinanceTracker/reports/copy_data.csv"
+18:31:53.365 DEBUG [WATCH] reports: /home/master/.qttest/share/Student/FinanceTracker/reports
+18:31:53.365 INFO [CHECK OK] 06: копия удалена после подтверждения
+18:31:53.365 INFO [CHECK OK] 06: операции записаны в лог [REPORTS]
+18:31:54.083 INFO [SHOT] /home/master/учёба/Для_гита/Сквозной_проект/Этап_10_Файлы_и_JSON/скриншоты/06_file_ops.png (900×560)
+18:31:54.083 INFO [CHECK OK] 06_file_ops.png сохранён
+18:31:54.083 INFO === 07_watch: изменение каталога извне ===
+18:31:54.084 DEBUG [WATCH] reports: /home/master/.qttest/share/Student/FinanceTracker/reports
+18:31:54.084 INFO [CHECK OK] 07: QFileSystemWatcher заметил изменение
+18:31:54.099 INFO [SHOT] /home/master/учёба/Для_гита/Сквозной_проект/Этап_10_Файлы_и_JSON/скриншоты/07_watch.png (900×560)
+18:31:54.099 INFO [CHECK OK] 07_watch.png сохранён
+18:31:54.099 INFO === 08_restart: загрузка из AppData ===
+18:31:54.100 DEBUG [WATCH] файл проекта изменён извне: /home/master/.qttest/share/Student/FinanceTracker/finance_project.json
+18:31:54.104 INFO [CHECK OK] 08: главное окно наблюдает за файлом проекта
+18:31:54.139 DEBUG [SHUTDOWN] cancel -> quit -> wait
+18:31:54.139 DEBUG [WORKER] флаг отмены выставлен из потока 0x7c0238126840
+18:31:54.142 DEBUG [SAVE] строк модели: 3 -> /home/master/.qttest/share/Student/FinanceTracker/finance_project.json
+18:31:54.142 DEBUG [CLOSE] сохранено -> accept()
+18:31:54.142 DEBUG [WATCH] файл проекта изменён извне: /home/master/.qttest/share/Student/FinanceTracker/finance_project.json
+18:31:54.142 DEBUG [WATCH] наблюдение за файлом проекта восстановлено
+18:31:54.142 INFO [CHECK OK] 08: окно закрыто с сохранением
+18:31:54.142 DEBUG [DESTROY] MainWindow: модель, view и делегат удалятся по дереву QObject
+18:31:54.145 DEBUG [CREATE] SpinnerWidget (angle зарегистрирован MOC)
+18:31:54.148 DEBUG [CREATE] NotificationWidget
+18:31:54.148 DEBUG [CREATE] AmountFilter (сумма: цифры + один разделитель)
+18:31:54.148 DEBUG [FILTER] AmountFilter установлен на amountEdit
+18:31:54.148 DEBUG [CREATE] HotkeyFilter (Ctrl+F на уровне приложения)
+18:31:54.148 DEBUG [HOTKEY] Ctrl+S — сохранить, Ctrl+N — новый расход, Ctrl+F — поиск
+18:31:54.148 DEBUG [WORKER] CsvImportWorker создан в потоке 0x7c0238126840
+18:31:54.148 DEBUG [IMPORT] рабочий поток запущен
+18:31:54.148 DEBUG [WATCH] наблюдение за файлом проекта: "/home/master/.qttest/share/Student/FinanceTracker/finance_project.json"
+18:31:54.149 DEBUG [CHART] категорий: 3, всего: 7 730,50 ₽
+18:31:54.149 DEBUG [CHART] категорий: 3, всего: 7 730,50 ₽
+18:31:54.149 DEBUG [MODEL] replaceAll: строк 3
+18:31:54.149 DEBUG [CHART] категорий: 3, всего: 7 730,50 ₽
+18:31:54.149 DEBUG [CHART] категорий: 3, всего: 7 730,50 ₽
+18:31:54.149 DEBUG [LOAD] загружено строк модели: 3 из "/home/master/.qttest/share/Student/FinanceTracker/finance_project.json"
+18:31:54.149 DEBUG [CONN] expenseAdded -> обработчик A (статус)
+18:31:54.149 DEBUG [CONN] динамических соединений категорий: 5
+18:31:54.149 DEBUG [CONN] таймер -> автосохранение (5000 мс)
+18:31:54.149 DEBUG [TIMER] таймер запущен, интервал 5000 мс
+18:31:54.149 DEBUG [CHART] категорий: 3, всего: 7 730,50 ₽
+18:31:54.149 DEBUG [CREATE] MainWindow (этап 10: файлы, JSON и QStandardPaths)
+18:31:54.149 DEBUG [MODEL] TransactionModel + TransactionFilterProxy + TransactionDelegate
+18:31:54.149 DEBUG [CHART] ExpenseChartWidget подключён к модели
+18:31:54.150 DEBUG [RESIZE] окно 1180 x 1040 | панели: QList(47, 47)
+18:31:54.155 INFO [CHECK OK] 08: после перезапуска загружены те же 3 операции
+18:31:54.155 INFO [CHECK OK] 08: в логе [LOAD] из AppData
+18:31:54.193 INFO [SHOT] /home/master/учёба/Для_гита/Сквозной_проект/Этап_10_Файлы_и_JSON/скриншоты/08_restart.png (1180×1040)
+18:31:54.193 INFO [CHECK OK] 08_restart.png сохранён
+18:31:54.196 DEBUG [SHUTDOWN] cancel -> quit -> wait
+18:31:54.196 DEBUG [WORKER] флаг отмены выставлен из потока 0x7c0238126840
+18:31:54.196 DEBUG [CLOSE] выход без сохранения -> accept()
+18:31:54.196 DEBUG [DESTROY] MainWindow: модель, view и делегат удалятся по дереву QObject
+18:31:54.198 INFO === Сценарий завершён: проверок 35, ошибок 0 ===

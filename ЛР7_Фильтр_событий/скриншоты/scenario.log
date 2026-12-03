@@ -1,0 +1,86 @@
+18:04:33.340 INFO === Сценарий скриншотов ЛР7: EventFilterDemo ===
+18:04:33.340 INFO [ENV] Qt 6.12.1, platform: offscreen, output: /home/master/учёба/Для_гита/ЛР7_Фильтр_событий/скриншоты
+18:04:33.348 DEBUG [CREATE] DigitFilter
+18:04:33.348 DEBUG [CREATE] HotkeyFilter (уровень приложения)
+18:04:33.349 DEBUG [INIT] Готово. Поле «цифры» защищено фильтром; хоткеи Ctrl+S/Ctrl+N/Ctrl+F работают при любом фокусе.
+18:04:33.349 DEBUG [EVENT] окно активировано (event())
+18:04:33.351 INFO [CHECK OK] все элементы интерфейса найдены
+18:04:33.351 INFO [UI] окно 760×620
+18:04:33.351 INFO === 01_main: стартовое окно, фильтр включён ===
+18:04:33.351 INFO [CHECK OK] 01: фильтр включён по умолчанию
+18:04:33.351 INFO [CHECK OK] 01: блокировок ещё нет
+18:04:33.365 INFO [SHOT] /home/master/учёба/Для_гита/ЛР7_Фильтр_событий/скриншоты/01_main.png (760×620)
+18:04:33.365 INFO [CHECK OK] 01_main.png сохранён
+18:04:33.365 INFO === 02_digits_only: ввод «abc123x» в защищённое поле ===
+18:04:33.365 DEBUG [BLOCK] символ «a»
+18:04:33.365 DEBUG [BLOCK] символ «b»
+18:04:33.365 DEBUG [BLOCK] символ «c»
+18:04:33.366 DEBUG [KEY] цифра «1» пропущена
+18:04:33.366 DEBUG [KEY] цифра «2» пропущена
+18:04:33.366 DEBUG [KEY] цифра «3» пропущена
+18:04:33.366 DEBUG [BLOCK] символ «x»
+18:04:33.366 INFO [CHECK OK] 02: в поле осталось только «123»
+18:04:33.366 INFO [CHECK OK] 02: заблокировано 4 символа (a, b, c, x)
+18:04:33.367 INFO [CHECK OK] 02: статус показывает причину блокировки
+18:04:33.367 INFO [CHECK OK] 02: в журнале есть [BLOCK] символ «a»
+18:04:33.380 INFO [SHOT] /home/master/учёба/Для_гита/ЛР7_Фильтр_событий/скриншоты/02_digits_only.png (760×620)
+18:04:33.380 INFO [CHECK OK] 02_digits_only.png сохранён
+18:04:33.380 INFO === 03_service_keys_paste: Backspace, стрелки, Ctrl+V ===
+18:04:33.380 DEBUG [KEY] служебная клавиша 16777219 пропущена
+18:04:33.380 INFO [CHECK OK] 03: Backspace работает (получилось «12»)
+18:04:33.380 DEBUG [KEY] служебная клавиша 16777234 пропущена
+18:04:33.380 DEBUG [KEY] служебная клавиша 16777233 пропущена
+18:04:33.380 DEBUG [PASTE] Ctrl+V из буфера «42» разрешена
+18:04:33.381 INFO [CHECK OK] 03: Ctrl+V с цифрами вставлен («1242»)
+18:04:33.381 INFO [CHECK OK] 03: цифровая вставка не считается блокировкой
+18:04:33.381 DEBUG [BLOCK] вставка из буфера: «abc»
+18:04:33.381 INFO [CHECK OK] 03: Ctrl+V с буквами не изменил поле
+18:04:33.381 INFO [CHECK OK] 03: вставка букв заблокирована (всего 5)
+18:04:33.381 INFO [CHECK OK] 03: в журнале есть [BLOCK] вставка из буфера
+18:04:33.394 INFO [SHOT] /home/master/учёба/Для_гита/ЛР7_Фильтр_событий/скриншоты/03_service_keys_paste.png (760×620)
+18:04:33.394 INFO [CHECK OK] 03_service_keys_paste.png сохранён
+18:04:33.394 INFO === 04_filter_off: removeEventFilter / installEventFilter ===
+18:04:33.394 DEBUG [FILTER] снят с digitEdit — буквы снова проходят
+18:04:33.394 INFO [CHECK OK] 04: журнал подтвердил снятие фильтра
+18:04:33.395 INFO [CHECK OK] 04: без фильтра буквы проходят («1242abc9»)
+18:04:33.395 DEBUG [FILTER] установлен на digitEdit
+18:04:33.395 DEBUG [BLOCK] символ «z»
+18:04:33.395 INFO [CHECK OK] 04: после возврата фильтра «z» не прошла
+18:04:33.395 INFO [CHECK OK] 04: счётчик блокировок вырос до 6
+18:04:33.409 INFO [SHOT] /home/master/учёба/Для_гита/ЛР7_Фильтр_событий/скриншоты/04_filter_off.png (760×620)
+18:04:33.409 INFO [CHECK OK] 04_filter_off.png сохранён
+18:04:33.409 INFO === 05_context_menu: ПКМ по защищённому и обычному полю ===
+18:04:33.409 DEBUG [BLOCK] контекстное меню (обход валидации)
+18:04:33.410 INFO [CHECK OK] 05: контекстное меню защищённого поля заблокировано
+18:04:33.410 INFO [CHECK OK] 05: в журнале [BLOCK] контекстное меню
+18:04:33.411 INFO [CHECK OK] 05: стандартное меню обычного поля получено
+18:04:33.438 INFO [SHOT] /home/master/учёба/Для_гита/ЛР7_Фильтр_событий/скриншоты/05_context_menu.png (1243×678)
+18:04:33.438 INFO [CHECK OK] 05_context_menu.png сохранён
+18:04:33.438 INFO === 06_hotkeys: Ctrl+S / Ctrl+F при фокусе на обычном поле ===
+18:04:33.439 DEBUG [SAVE] сессия сохранена: /home/master/.local/share/University/EventFilterDemo/session.txt (Ctrl+S)
+18:04:33.439 INFO [CHECK OK] 06: Ctrl+S сохранил session.txt (путь: /home/master/.local/share/University/EventFilterDemo/session.txt)
+18:04:33.439 INFO [CHECK OK] 06: в журнале [SAVE] от Ctrl+S
+18:04:33.439 DEBUG [HOTKEY] Ctrl+F перехвачен на уровне приложения
+18:04:33.439 DEBUG [EVENT] окно деактивировано (event())
+18:04:33.489 DEBUG [FIND] «BLOCK» найдено и выделено (Ctrl+F)
+18:04:33.490 INFO [CHECK OK] 06: Ctrl+F перехвачен фильтром qApp и нашёл подстроку
+18:04:33.490 INFO [CHECK OK] 06: в scenario.log есть [HOTKEY] Ctrl+F
+18:04:33.505 INFO [SHOT] /home/master/учёба/Для_гита/ЛР7_Фильтр_событий/скриншоты/06_hotkeys.png (760×620)
+18:04:33.505 INFO [CHECK OK] 06_hotkeys.png сохранён
+18:04:33.505 DEBUG [EVENT] окно активировано (event())
+18:04:33.506 DEBUG [NEW] новая сессия (Ctrl+N)
+18:04:33.507 INFO [CHECK OK] 06: Ctrl+N очистил оба поля
+18:04:33.507 INFO [CHECK OK] 06: Ctrl+N обнулил счётчик блокировок
+18:04:33.507 INFO === 07_close_confirm: accept/ignore в closeEvent ===
+18:04:33.508 DEBUG [EVENT] окно деактивировано (event())
+18:04:33.539 DEBUG [CLOSE] отменено пользователем -> ignore()
+18:04:33.539 INFO [CHECK OK] 07: «Отмена» -> ignore(), окно осталось открытым
+18:04:33.539 INFO [CHECK OK] 07: в журнале [CLOSE] отменено -> ignore()
+18:04:33.552 INFO [SHOT] /home/master/учёба/Для_гита/ЛР7_Фильтр_событий/скриншоты/07_close_confirm.png (760×620)
+18:04:33.552 INFO [CHECK OK] 07_close_confirm.png сохранён
+18:04:33.564 DEBUG [SAVE] сессия сохранена: /home/master/.local/share/University/EventFilterDemo/session.txt (Ctrl+S)
+18:04:33.564 DEBUG [CLOSE] принято -> accept()
+18:04:33.564 INFO [CHECK OK] 07: «Да» -> onSave() + accept(), окно закрылось
+18:04:33.564 INFO [CHECK OK] 07: в журнале [CLOSE] принято -> accept()
+18:04:33.565 DEBUG [DESTROY] MainWindow
+18:04:33.565 INFO === Сценарий завершён: проверок 37, ошибок 0 ===

@@ -1,0 +1,157 @@
+#ifndef MAINWINDOW_H
+#define MAINWINDOW_H
+
+#include <QMetaObject>
+#include <QStringList>
+#include <QWidget>
+
+class QCloseEvent;
+class QCheckBox;
+class QComboBox;
+class QDateEdit;
+class QDoubleSpinBox;
+class QFormLayout;
+class QGridLayout;
+class QHBoxLayout;
+class QLabel;
+class QLineEdit;
+class QListView;
+class QProgressBar;
+class QPushButton;
+class QSplitter;
+class QStackedWidget;
+class QTimer;
+class QVBoxLayout;
+
+class AmountFilter;
+class ExpenseChartWidget;
+class HotkeyFilter;
+class ObjectTreeDialog;
+class TransactionDelegate;
+class TransactionFilterProxy;
+class TransactionModel;
+
+class MainWindow : public QWidget
+{
+    Q_OBJECT
+
+public:
+    explicit MainWindow(QWidget *parent = nullptr);
+    ~MainWindow() override;
+
+    // Счётчик блокировок фильтра — для сценария проверки.
+    int blockedInputs() const { return m_blockedInputs; }
+
+protected:
+    void closeEvent(QCloseEvent *event) override;
+    void resizeEvent(QResizeEvent *event) override;
+
+private slots:
+    void addExpenseFromForm();
+    void archiveSelected();
+    void deleteSelected();
+    void clearAllExpenses();
+    void showObjectTree();
+
+    void onBudgetChanged(double budget);
+    void onTotalsChanged(double spent, double remaining);
+    void onExpenseAdded(const QString &category, double amount, double remaining);
+    void onError(const QString &message);
+    void updateSummary();
+    void updateSelectionState();
+    void updateEmptyState();
+    void updateFilterCounts();
+    void updateChart();
+    void applyFilters();
+    void applySort();
+
+    void toggleTimer();
+    void toggleTimerMode();
+    void toggleExpenseHandler();
+    void addCategory();
+    void resetCategories();
+    void focusAmountField();
+    void focusSearchField();
+    void toggleDensity();
+    void dumpLayoutInfo();
+
+private:
+    enum class TimerMode { AutoSave, BudgetCheck };
+
+    void setupUi();
+    void setupInputFilters();
+    void setupHotkeys();
+    void setupTimers();
+    void connectModel();
+    void loadData();
+    void saveNow(bool quiet);
+    void rebuildTimerConnection();
+    void rebuildCategoryButtons();
+    void updateBlinkState(bool low);
+    void updateTimerUi();
+    void connectExpenseHandler();
+    QString dataFilePath() const;
+    double parseAmount(const QString &text, bool *ok) const;
+    void setStatus(const QString &text, bool error = false);
+
+    TransactionModel *m_model = nullptr;
+    TransactionFilterProxy *m_proxy = nullptr;
+    TransactionDelegate *m_delegate = nullptr;
+
+    QLabel *m_summaryLabel = nullptr;
+    QLabel *m_statusLabel = nullptr;
+    QLabel *m_warningLabel = nullptr;
+    QLabel *m_timerStatus = nullptr;
+    QLabel *m_emptyLabel = nullptr;
+    QProgressBar *m_progress = nullptr;
+    QCheckBox *m_chartAaCheck = nullptr;
+    QDoubleSpinBox *m_budgetSpin = nullptr;
+    QComboBox *m_categoryCombo = nullptr;
+    QLineEdit *m_amountEdit = nullptr;
+    QDateEdit *m_dateEdit = nullptr;
+    QLineEdit *m_noteEdit = nullptr;
+    QPushButton *m_addButton = nullptr;
+    QPushButton *m_archiveButton = nullptr;
+    QPushButton *m_deleteButton = nullptr;
+    QPushButton *m_clearButton = nullptr;
+    QPushButton *m_treeButton = nullptr;
+    QPushButton *m_dumpButton = nullptr;
+    QPushButton *m_densityButton = nullptr;
+    QPushButton *m_timerButton = nullptr;
+    QPushButton *m_modeButton = nullptr;
+    QPushButton *m_handlerButton = nullptr;
+    QPushButton *m_addCategoryButton = nullptr;
+    QPushButton *m_resetCategoriesButton = nullptr;
+    QLineEdit *m_searchEdit = nullptr;
+    QComboBox *m_filterCombo = nullptr;
+    QComboBox *m_sortCombo = nullptr;
+    QListView *m_view = nullptr;
+    QStackedWidget *m_listStack = nullptr;
+    ExpenseChartWidget *m_chart = nullptr;
+    QVBoxLayout *m_rootLayout = nullptr;
+    QFormLayout *m_formLayout = nullptr;
+    QGridLayout *m_quickButtonsLayout = nullptr;
+    QSplitter *m_splitter = nullptr;
+
+    ObjectTreeDialog *m_treeDialog = nullptr;
+    AmountFilter *m_amountFilter = nullptr;
+    HotkeyFilter *m_hotkeyFilter = nullptr;
+
+    QStringList m_categories;
+    QList<QPushButton *> m_categoryButtons;
+    QList<QMetaObject::Connection> m_categoryConnections;
+
+    QTimer *m_timer = nullptr;
+    QTimer *m_blinkTimer = nullptr;
+    QMetaObject::Connection m_timerConnection;
+    QMetaObject::Connection m_blinkConnection;
+    QMetaObject::Connection m_expenseHandlerConnection;
+
+    TimerMode m_timerMode = TimerMode::AutoSave;
+    bool m_handlerAlt = false;
+    bool m_blinkVisible = false;
+    bool m_compact = false;
+    int m_blockedInputs = 0;
+};
+
+#endif // MAINWINDOW_H

@@ -1,0 +1,44 @@
+# Артефакты сборки
+build/
+build-*/
+debug/
+release/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# Объектные файлы и MOC/UIC/RCC
+*.o
+*.obj
+moc_*
+ui_*
+qrc_*
+
+# IDE
+*.user
+*.user.*
+.vscode/
+.idea/
+
+# Исполняемые файлы
+FinanceTracker
+*.exe
+*.dll
+*.so
+*.so.*
+
+# Данные приложения
+finance_data.json
+*.db
+*.db-journal
+
+.DS_Store
+Thumbs.db
+
+# Данные сквозного проекта
+finance_data.json
+finance_project.json
+*.ftr
+*.db
+*.db-journal

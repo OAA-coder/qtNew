@@ -1,0 +1,77 @@
+18:31:36.124 INFO === Скриншоты сквозного проекта, этап 7 ===
+18:31:36.124 INFO [ENV] Qt 6.12.1, platform: offscreen, data: /home/master/учёба/screenshots/tools/skvoznoy/build/finance_data.json
+18:31:36.137 DEBUG [CREATE] AmountFilter (сумма: цифры + один разделитель)
+18:31:36.137 DEBUG [FILTER] AmountFilter установлен на amountEdit
+18:31:36.137 DEBUG [CREATE] HotkeyFilter (Ctrl+F на уровне приложения)
+18:31:36.137 DEBUG [HOTKEY] Ctrl+S — сохранить, Ctrl+N — новый расход, Ctrl+F — поиск
+18:31:36.137 DEBUG [LOAD] файл не найден: "/home/master/учёба/screenshots/tools/skvoznoy/build/finance_data.json" — стартуем с пустой моделью
+18:31:36.137 DEBUG [CONN] expenseAdded -> обработчик A (статус)
+18:31:36.137 DEBUG [CONN] динамических соединений категорий: 5
+18:31:36.137 DEBUG [CONN] таймер -> автосохранение (5000 мс)
+18:31:36.137 DEBUG [TIMER] таймер запущен, интервал 5000 мс
+18:31:36.137 DEBUG [CHART] категорий: 0, всего: 0,00 ₽
+18:31:36.137 DEBUG [CREATE] MainWindow (этап 7: eventFilter + глобальные хоткеи)
+18:31:36.137 DEBUG [MODEL] TransactionModel + TransactionFilterProxy + TransactionDelegate
+18:31:36.137 DEBUG [CHART] ExpenseChartWidget подключён к модели
+18:31:36.139 DEBUG [RESIZE] окно 1180 x 980 | панели: QList(47, 47)
+18:31:36.147 INFO [CHECK OK] элементы интерфейса найдены
+18:31:36.147 INFO [CHECK OK] 01: поле суммы — QLineEdit (было QDoubleSpinBox)
+18:31:36.147 INFO [CHECK OK] 01: блокировок ещё нет
+18:31:36.181 INFO [SHOT] /home/master/учёба/Для_гита/Сквозной_проект/Этап_7_Фильтр_событий/скриншоты/01_main.png (1180×980)
+18:31:36.182 INFO [CHECK OK] 01_main.png сохранён
+18:31:36.182 INFO === 02_amount_filter: «12a3,4,5» ===
+18:31:36.183 DEBUG [BLOCK] символ «a»
+18:31:36.183 DEBUG [BLOCK] второй десятичный разделитель
+18:31:36.184 INFO [CHECK OK] 02: в поле осталось «123,45»
+18:31:36.184 INFO [CHECK OK] 02: заблокированы буква и второй разделитель
+18:31:36.184 INFO [CHECK OK] 02: статус объясняет блокировку
+18:31:36.218 INFO [SHOT] /home/master/учёба/Для_гита/Сквозной_проект/Этап_7_Фильтр_событий/скриншоты/02_amount_filter.png (1180×980)
+18:31:36.218 INFO [CHECK OK] 02_amount_filter.png сохранён
+18:31:36.218 INFO === 03_paste: буквы блокируются, сумма проходит ===
+18:31:36.219 DEBUG [AMOUNT] вставка «999,90» разрешена
+18:31:36.219 INFO [CHECK OK] 03: Ctrl+V со суммой вставил «999,90»
+18:31:36.219 DEBUG [BLOCK] вставка «abc»
+18:31:36.220 INFO [CHECK OK] 03: Ctrl+V с буквами не изменил поле
+18:31:36.220 INFO [CHECK OK] 03: вставка букв заблокирована
+18:31:36.252 INFO [SHOT] /home/master/учёба/Для_гита/Сквозной_проект/Этап_7_Фильтр_событий/скриншоты/03_paste.png (1180×980)
+18:31:36.252 INFO [CHECK OK] 03_paste.png сохранён
+18:31:36.252 INFO === 04_hotkeys: Ctrl+F / Ctrl+N / Ctrl+S ===
+18:31:36.254 DEBUG [CHART] категорий: 1, всего: 1 250,50 ₽
+18:31:36.254 DEBUG [CHART] категорий: 1, всего: 1 250,50 ₽
+18:31:36.254 DEBUG [MODEL] insertRows: 0 "Продукты" 1250.5
+18:31:36.254 DEBUG [CHART] категорий: 1, всего: 1 250,50 ₽
+18:31:36.255 DEBUG [HANDLER A] статус обновлён
+18:31:36.255 DEBUG [CONN] динамических соединений категорий: 6
+18:31:36.261 DEBUG [CHART] категорий: 2, всего: 1 730,50 ₽
+18:31:36.261 DEBUG [CHART] категорий: 2, всего: 1 730,50 ₽
+18:31:36.261 DEBUG [MODEL] insertRows: 1 "Транспорт" 480
+18:31:36.261 DEBUG [CHART] категорий: 2, всего: 1 730,50 ₽
+18:31:36.261 DEBUG [HANDLER A] статус обновлён
+18:31:36.266 DEBUG [CHART] категорий: 3, всего: 7 730,50 ₽
+18:31:36.266 DEBUG [CHART] категорий: 3, всего: 7 730,50 ₽
+18:31:36.266 DEBUG [MODEL] insertRows: 2 "Жильё" 6000
+18:31:36.266 DEBUG [CHART] категорий: 3, всего: 7 730,50 ₽
+18:31:36.266 DEBUG [HANDLER A] статус обновлён
+18:31:36.268 INFO [CHECK OK] 04: три расхода добавлены через форму
+18:31:36.268 DEBUG [HOTKEY] Ctrl+F перехвачен на уровне приложения
+18:31:36.268 DEBUG [HOTKEY] фокус переведён в поиск
+18:31:36.270 INFO [CHECK OK] 04: Ctrl+F перевёл фокус в поиск
+18:31:36.270 INFO [CHECK OK] 04: статус сообщает о поиске
+18:31:36.270 INFO [CHECK OK] 04: Ctrl+N вернул фокус в форму нового расхода
+18:31:36.273 DEBUG [SAVE] строк модели: 3 -> "/home/master/учёба/screenshots/tools/skvoznoy/build/finance_data.json"
+18:31:36.274 INFO [CHECK OK] 04: Ctrl+S сохранил finance_data.json
+18:31:36.274 INFO [CHECK OK] 04: в scenario.log есть [SAVE]
+18:31:36.309 INFO [SHOT] /home/master/учёба/Для_гита/Сквозной_проект/Этап_7_Фильтр_событий/скриншоты/04_hotkeys.png (1180×980)
+18:31:36.309 INFO [CHECK OK] 04_hotkeys.png сохранён
+18:31:36.309 INFO === 05_close_confirm: Cancel -> ignore() ===
+18:31:36.314 DEBUG [CLOSE] отменено -> ignore()
+18:31:36.314 INFO [CHECK OK] 05: «Отмена» оставила окно открытым (ignore)
+18:31:36.314 INFO [CHECK OK] 05: в scenario.log [CLOSE] отменено
+18:31:36.348 INFO [SHOT] /home/master/учёба/Для_гита/Сквозной_проект/Этап_7_Фильтр_событий/скриншоты/05_close_confirm.png (1180×980)
+18:31:36.348 INFO [CHECK OK] 05_close_confirm.png сохранён
+18:31:36.351 DEBUG [SAVE] строк модели: 3 -> "/home/master/учёба/screenshots/tools/skvoznoy/build/finance_data.json"
+18:31:36.351 DEBUG [CLOSE] сохранено -> accept()
+18:31:36.351 INFO [CHECK OK] 05: «Сохранить» закрыла окно (accept)
+18:31:36.351 INFO [CHECK OK] 05: данные сохранены перед выходом
+18:31:36.351 DEBUG [DESTROY] MainWindow: модель, view и делегат удалятся по дереву QObject
+18:31:36.352 INFO === Сценарий завершён: проверок 24, ошибок 0 ===
